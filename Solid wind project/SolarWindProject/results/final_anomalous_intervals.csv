@@ -1,0 +1,1127 @@
+event_id,start_time,end_time,duration_hrs,stat_hours,ml_hours,max_Vsw_kms,max_Np_cm3,max_Tp_K,max_B_nT,min_Bz_nT,min_Dst_nT,geoeffective,storm_category,physical_classification
+1,2014-01-01 08:00:00,2014-01-01 16:00:00,9,9,3,522.0,16.3,252535.0,14.5,-8.3,-39.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+4,2014-01-07 16:00:00,2014-01-08 02:00:00,11,9,1,405.0,13.4,135884.0,7.9,-5.2,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+5,2014-01-09 00:00:00,2014-01-09 01:00:00,2,2,0,383.0,15.6,50823.0,5.7,-3.2,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+6,2014-01-09 21:00:00,2014-01-09 22:00:00,2,2,0,411.0,6.4,364752.0,9.7,0.5,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+7,2014-01-12 07:00:00,2014-01-12 08:00:00,2,2,0,499.0,2.7,334713.0,5.9,-1.6,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+8,2014-01-12 16:00:00,2014-01-14 15:00:00,48,44,20,878.0,2.4,1348948.0,11.6,-3.6,-20.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+9,2014-01-18 21:00:00,2014-01-19 01:00:00,5,5,0,334.0,13.0,21274.0,3.1,-0.0,-1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+10,2014-01-21 01:00:00,2014-01-21 03:00:00,3,3,0,338.0,13.4,71990.0,7.7,2.8,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+11,2014-01-21 09:00:00,2014-01-23 08:00:00,48,42,5,591.0,33.3,337899.0,12.1,-5.7,-17.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+12,2014-01-28 16:00:00,2014-01-28 19:00:00,4,4,0,355.0,7.2,24717.0,11.8,-3.5,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+13,2014-01-29 01:00:00,2014-01-29 11:00:00,11,11,0,484.0,3.5,577154.0,9.5,-0.1,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+14,2014-02-04 07:00:00,2014-02-04 09:00:00,3,3,0,347.0,10.9,51460.0,8.2,3.2,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+16,2014-02-07 17:00:00,2014-02-08 07:00:00,15,12,9,459.0,41.1,121302.0,13.8,-5.4,-39.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+17,2014-02-15 14:00:00,2014-02-16 16:00:00,27,25,18,449.0,47.7,134918.0,16.2,-7.4,-31.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+18,2014-02-19 04:00:00,2014-02-19 17:00:00,14,14,8,528.0,20.6,310812.0,18.6,-12.9,-119.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+19,2014-02-20 04:00:00,2014-02-20 10:00:00,7,7,4,688.0,4.1,435630.0,14.4,-8.5,-95.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+20,2014-02-23 07:00:00,2014-02-23 10:00:00,4,4,3,484.0,23.7,107905.0,9.8,-3.3,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+21,2014-02-23 14:00:00,2014-02-23 21:00:00,8,6,0,472.0,16.3,150738.0,12.1,-8.3,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+22,2014-02-27 16:00:00,2014-02-28 05:00:00,14,13,8,481.0,29.7,216949.0,16.6,-12.0,-97.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+23,2014-03-12 23:00:00,2014-03-13 01:00:00,3,3,0,324.0,19.9,33293.0,8.6,-8.2,-43.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+24,2014-03-13 21:00:00,2014-03-14 02:00:00,6,4,0,498.0,5.1,274955.0,7.1,0.5,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+25,2014-03-20 11:00:00,2014-03-20 18:00:00,8,8,1,341.0,27.7,34677.0,6.9,0.7,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+26,2014-03-21 10:00:00,2014-03-21 11:00:00,2,2,0,345.0,17.1,31268.0,6.0,-1.7,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+27,2014-03-22 10:00:00,2014-03-23 01:00:00,16,14,0,509.0,5.1,453218.0,9.9,-0.3,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+28,2014-03-25 20:00:00,2014-03-26 03:00:00,8,7,2,515.0,13.0,421564.0,8.4,-2.4,-23.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+29,2014-03-27 06:00:00,2014-03-27 07:00:00,2,2,0,398.0,2.8,253215.0,4.7,-3.0,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+31,2014-04-05 15:00:00,2014-04-06 15:00:00,25,25,8,497.0,36.2,112935.0,17.6,-1.0,-15.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+32,2014-04-07 13:00:00,2014-04-07 16:00:00,4,2,1,383.0,22.3,66982.0,9.1,-6.1,-23.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+34,2014-04-08 15:00:00,2014-04-08 23:00:00,9,8,0,446.0,3.0,285123.0,5.6,1.3,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+35,2014-04-11 05:00:00,2014-04-11 07:00:00,3,3,0,374.0,14.4,14857.0,5.2,-1.7,-83.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+36,2014-04-12 02:00:00,2014-04-12 11:00:00,10,8,0,350.0,17.4,31104.0,9.6,-8.9,-87.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+38,2014-04-16 20:00:00,2014-04-17 05:00:00,10,7,0,347.0,19.2,46162.0,7.8,-5.4,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+39,2014-04-17 13:00:00,2014-04-17 23:00:00,11,10,0,415.0,9.6,209983.0,9.2,-6.1,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+41,2014-04-20 11:00:00,2014-04-21 03:00:00,17,17,12,675.0,9.9,752997.0,15.2,-3.3,-32.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+44,2014-04-25 00:00:00,2014-04-25 01:00:00,2,2,0,473.0,2.8,171737.0,4.8,-2.4,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+45,2014-04-29 18:00:00,2014-04-29 21:00:00,4,3,1,289.0,26.0,21253.0,7.4,-4.0,-67.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+46,2014-04-30 17:00:00,2014-04-30 18:00:00,2,2,0,302.0,21.4,43165.0,8.9,-5.2,-52.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+47,2014-05-03 18:00:00,2014-05-03 20:00:00,3,2,1,354.0,15.9,47768.0,10.0,-5.8,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+48,2014-05-04 02:00:00,2014-05-04 08:00:00,7,6,2,360.0,28.1,112469.0,9.2,-6.6,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+49,2014-05-08 05:00:00,2014-05-08 14:00:00,10,8,0,353.0,21.4,92469.0,10.4,-9.2,-46.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+51,2014-05-09 03:00:00,2014-05-09 05:00:00,3,2,0,370.0,8.4,143051.0,6.3,-1.6,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+52,2014-05-12 03:00:00,2014-05-12 09:00:00,7,7,0,450.0,4.4,109281.0,4.6,-2.9,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+56,2014-05-23 00:00:00,2014-05-24 20:00:00,45,44,3,511.0,8.9,393460.0,12.9,-7.5,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+57,2014-05-25 00:00:00,2014-05-25 12:00:00,13,12,0,449.0,2.5,65877.0,3.3,-2.3,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+58,2014-05-27 22:00:00,2014-05-28 00:00:00,3,3,0,320.0,21.2,25229.0,4.1,-0.2,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+59,2014-05-30 17:00:00,2014-05-30 22:00:00,6,6,0,358.0,11.1,24816.0,11.4,-8.1,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+61,2014-06-07 17:00:00,2014-06-07 22:00:00,6,5,3,432.0,19.5,140586.0,13.9,-5.4,-36.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+62,2014-06-08 02:00:00,2014-06-09 14:00:00,37,35,12,618.0,42.7,239757.0,26.0,-9.5,-37.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+63,2014-06-10 18:00:00,2014-06-10 20:00:00,3,2,0,453.0,3.4,184091.0,6.6,-0.8,-11.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+64,2014-06-11 01:00:00,2014-06-11 03:00:00,3,3,0,533.0,4.2,176071.0,3.0,-0.3,-8.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+65,2014-06-11 07:00:00,2014-06-12 03:00:00,21,21,0,603.0,2.6,181254.0,6.0,-2.0,-8.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+66,2014-06-17 21:00:00,2014-06-18 08:00:00,12,12,0,468.0,3.1,443838.0,9.9,-6.5,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+67,2014-06-18 22:00:00,2014-06-19 10:00:00,13,10,0,459.0,9.1,243714.0,9.6,-6.5,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+68,2014-06-20 22:00:00,2014-06-21 04:00:00,7,5,0,438.0,5.7,188935.0,8.4,-0.6,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+69,2014-06-25 14:00:00,2014-06-25 20:00:00,7,6,0,325.0,25.0,30526.0,6.0,-3.4,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+71,2014-07-14 10:00:00,2014-07-15 14:00:00,29,28,5,467.0,36.0,239558.0,14.9,-3.8,-9.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+72,2014-07-21 19:00:00,2014-07-21 21:00:00,3,3,0,287.0,19.6,19812.0,5.8,-3.4,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+76,2014-07-28 03:00:00,2014-07-28 10:00:00,8,7,1,393.0,24.8,220608.0,10.6,-4.4,-14.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+77,2014-08-01 04:00:00,2014-08-01 07:00:00,4,4,0,331.0,17.6,44022.0,8.6,3.4,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+79,2014-08-10 22:00:00,2014-08-11 06:00:00,9,9,0,418.0,7.9,336279.0,8.0,0.0,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+80,2014-08-11 23:00:00,2014-08-12 06:00:00,8,7,0,503.0,3.9,284560.0,7.0,-4.4,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+81,2014-08-17 08:00:00,2014-08-17 21:00:00,14,13,2,309.0,32.6,26606.0,8.0,-3.7,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+82,2014-08-19 07:00:00,2014-08-19 09:00:00,3,3,1,356.0,22.4,118295.0,10.1,-0.8,-13.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+83,2014-08-19 16:00:00,2014-08-20 22:00:00,31,30,12,420.0,19.7,127155.0,20.7,-6.3,-30.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+84,2014-08-26 12:00:00,2014-08-28 00:00:00,37,32,3,327.0,26.5,234936.0,14.4,-13.1,-79.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+85,2014-08-28 05:00:00,2014-08-28 15:00:00,11,10,0,328.0,9.0,322774.0,13.0,-9.9,-63.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+86,2014-09-06 05:00:00,2014-09-06 15:00:00,11,8,3,354.0,24.9,71145.0,10.2,-5.7,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+87,2014-09-10 22:00:00,2014-09-11 00:00:00,3,3,0,372.0,21.7,63247.0,7.1,-3.7,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+88,2014-09-12 00:00:00,2014-09-12 08:00:00,9,9,6,468.0,21.6,206387.0,14.0,-9.2,-88.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+89,2014-09-12 16:00:00,2014-09-13 21:00:00,30,29,28,729.0,19.3,839563.0,31.7,-11.3,-88.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+90,2014-09-14 14:00:00,2014-09-14 16:00:00,3,3,0,495.0,1.6,225012.0,5.7,1.9,-29.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+91,2014-09-19 01:00:00,2014-09-19 20:00:00,20,19,12,503.0,44.3,302332.0,15.7,-8.9,-35.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+93,2014-09-20 13:00:00,2014-09-20 14:00:00,2,2,0,539.0,2.8,227064.0,6.1,-1.0,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+94,2014-09-20 19:00:00,2014-09-21 00:00:00,6,5,0,546.0,2.1,242695.0,5.0,-1.3,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+95,2014-10-03 21:00:00,2014-10-05 08:00:00,36,35,3,437.0,20.5,430829.0,14.3,-2.6,-9.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+96,2014-10-08 04:00:00,2014-10-08 10:00:00,7,6,1,354.0,23.7,33662.0,9.5,-6.8,-51.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+97,2014-10-11 11:00:00,2014-10-11 12:00:00,2,2,0,335.0,19.3,26412.0,8.0,-4.4,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+98,2014-10-11 16:00:00,2014-10-13 07:00:00,40,38,7,356.0,40.2,43513.0,8.6,-2.5,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+99,2014-10-14 08:00:00,2014-10-14 10:00:00,3,3,0,372.0,19.1,23193.0,10.9,3.7,-49.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+100,2014-10-14 14:00:00,2014-10-15 01:00:00,12,5,6,499.0,21.2,224745.0,14.3,-7.9,-49.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+103,2014-10-19 15:00:00,2014-10-19 16:00:00,2,2,0,404.0,1.1,268503.0,10.6,1.6,-49.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+104,2014-10-21 04:00:00,2014-10-21 06:00:00,3,3,0,606.0,3.4,393981.0,6.6,-2.5,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+105,2014-10-21 10:00:00,2014-10-21 14:00:00,5,5,0,653.0,1.3,350555.0,7.6,-2.4,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+106,2014-10-30 22:00:00,2014-10-30 23:00:00,2,2,0,337.0,15.6,64293.0,9.4,-1.8,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+107,2014-11-01 07:00:00,2014-11-01 17:00:00,11,10,1,522.0,4.7,307989.0,14.9,1.5,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+108,2014-11-04 00:00:00,2014-11-04 07:00:00,8,8,0,417.0,15.8,74207.0,11.7,-3.7,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+109,2014-11-04 17:00:00,2014-11-05 05:00:00,13,11,4,485.0,24.2,130273.0,12.2,-4.9,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+110,2014-11-05 17:00:00,2014-11-05 18:00:00,2,2,0,537.0,4.2,239141.0,6.9,1.7,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+111,2014-11-07 10:00:00,2014-11-07 11:00:00,2,2,0,456.0,17.2,32340.0,7.2,1.2,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+112,2014-11-10 06:00:00,2014-11-10 15:00:00,10,10,3,508.0,13.3,320175.0,14.7,-3.6,-52.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+114,2014-11-15 22:00:00,2014-11-16 19:00:00,22,21,1,641.0,4.0,414960.0,7.7,-4.5,-59.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+116,2014-11-29 06:00:00,2014-11-29 09:00:00,4,4,0,392.0,17.6,133418.0,12.4,2.9,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+117,2014-12-01 18:00:00,2014-12-01 23:00:00,6,5,5,588.0,12.7,384666.0,14.0,-6.6,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+118,2014-12-06 06:00:00,2014-12-06 22:00:00,17,16,16,688.0,25.1,640151.0,22.6,-1.1,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+119,2014-12-07 05:00:00,2014-12-07 13:00:00,9,9,0,747.0,3.5,357739.0,7.0,-3.3,-43.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+120,2014-12-07 19:00:00,2014-12-07 23:00:00,5,3,0,766.0,2.7,276952.0,5.7,-3.9,-43.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+121,2014-12-08 13:00:00,2014-12-08 19:00:00,7,5,1,723.0,5.3,299473.0,6.7,-1.4,-42.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+122,2014-12-11 22:00:00,2014-12-12 02:00:00,5,4,1,447.0,19.7,133290.0,9.9,-2.5,-53.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+123,2014-12-12 08:00:00,2014-12-12 21:00:00,14,12,0,599.0,6.6,371709.0,10.1,-7.0,-53.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+124,2014-12-21 19:00:00,2014-12-23 06:00:00,36,32,21,476.0,24.6,337023.0,26.3,-14.9,-71.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+125,2014-12-23 11:00:00,2014-12-24 02:00:00,16,15,11,551.0,14.1,668823.0,28.7,-11.4,-57.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+126,2014-12-28 14:00:00,2014-12-28 21:00:00,8,5,0,404.0,13.4,129316.0,12.6,-6.8,-42.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+128,2014-12-29 12:00:00,2014-12-30 05:00:00,18,10,9,702.0,12.7,370550.0,13.0,-8.9,-42.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+130,2015-01-02 13:00:00,2015-01-02 15:00:00,3,3,0,432.0,15.8,110153.0,9.0,-5.0,-49.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+131,2015-01-02 20:00:00,2015-01-03 05:00:00,10,8,5,438.0,33.0,170404.0,11.2,-6.6,-49.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+132,2015-01-05 05:00:00,2015-01-05 11:00:00,7,6,0,515.0,5.9,443238.0,11.8,-0.5,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+134,2015-01-07 01:00:00,2015-01-07 22:00:00,22,20,12,475.0,29.4,167482.0,21.6,-17.3,-107.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+135,2015-01-08 03:00:00,2015-01-08 06:00:00,4,4,1,464.0,19.8,94268.0,10.4,-3.6,-57.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+136,2015-01-20 15:00:00,2015-01-21 16:00:00,26,26,12,432.0,56.5,239849.0,18.8,-5.6,-30.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+137,2015-01-21 22:00:00,2015-01-22 00:00:00,3,3,1,482.0,7.2,216447.0,12.9,-1.8,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+138,2015-01-25 22:00:00,2015-01-26 15:00:00,18,17,4,384.0,30.7,114828.0,15.4,-10.9,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+139,2015-01-27 03:00:00,2015-01-27 07:00:00,5,3,1,487.0,15.1,137388.0,12.5,-4.3,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+140,2015-01-31 23:00:00,2015-02-01 02:00:00,4,2,1,441.0,20.5,166923.0,10.9,-4.2,-31.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+141,2015-02-01 06:00:00,2015-02-03 06:00:00,49,43,15,695.0,14.5,441676.0,13.9,-9.9,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+142,2015-02-08 14:00:00,2015-02-08 21:00:00,8,6,0,556.0,2.5,345021.0,8.7,-1.6,-25.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+144,2015-02-16 14:00:00,2015-02-17 17:00:00,28,27,2,410.0,16.8,238960.0,15.4,-8.6,-69.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+145,2015-02-17 21:00:00,2015-02-17 22:00:00,2,2,0,379.0,7.5,157923.0,13.2,-12.0,-69.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+147,2015-02-23 08:00:00,2015-02-24 04:00:00,21,18,13,469.0,31.7,325456.0,13.9,-7.7,-58.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+148,2015-02-28 06:00:00,2015-02-28 17:00:00,12,9,0,395.0,23.8,85657.0,9.3,-4.9,-56.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+149,2015-02-28 21:00:00,2015-03-01 01:00:00,5,2,3,484.0,19.7,257617.0,12.6,-7.2,-56.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+151,2015-03-02 03:00:00,2015-03-02 12:00:00,10,6,5,634.0,10.6,360899.0,12.0,-8.5,-64.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+152,2015-03-04 10:00:00,2015-03-04 11:00:00,2,0,2,467.0,18.4,48106.0,8.6,0.6,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+153,2015-03-15 04:00:00,2015-03-15 12:00:00,9,9,0,326.0,23.4,38221.0,6.2,-4.0,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+154,2015-03-15 17:00:00,2015-03-15 20:00:00,4,3,2,323.0,20.7,58679.0,13.1,-0.1,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+155,2015-03-16 00:00:00,2015-03-16 21:00:00,22,19,17,431.0,38.8,103257.0,14.9,-6.9,-198.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+156,2015-03-17 05:00:00,2015-03-18 10:00:00,30,29,21,614.0,33.7,807336.0,31.5,-18.6,-234.0,True,Severe Storm (<= -200 nT),ICME (Catalog Confirmed)
+160,2015-03-22 07:00:00,2015-03-22 12:00:00,6,0,5,706.0,12.5,178395.0,10.7,-2.1,-56.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+163,2015-03-28 22:00:00,2015-03-29 04:00:00,7,3,4,413.0,23.8,29160.0,15.4,-4.8,-46.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+164,2015-03-31 09:00:00,2015-04-01 00:00:00,16,16,6,423.0,23.7,168008.0,15.9,-1.5,-13.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+165,2015-04-03 00:00:00,2015-04-03 04:00:00,5,2,3,515.0,17.5,331184.0,11.6,1.0,-33.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+166,2015-04-09 22:00:00,2015-04-11 00:00:00,27,27,14,449.0,32.4,73216.0,19.9,-12.6,-85.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+167,2015-04-14 07:00:00,2015-04-17 03:00:00,69,59,26,674.0,48.7,491217.0,15.6,-9.2,-88.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+169,2015-04-20 14:00:00,2015-04-21 04:00:00,15,13,4,566.0,25.2,295951.0,13.6,-2.4,-37.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+170,2015-04-21 15:00:00,2015-04-21 16:00:00,2,2,0,576.0,5.0,213514.0,6.1,0.3,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+172,2015-04-29 23:00:00,2015-04-30 07:00:00,9,8,1,315.0,19.8,60682.0,9.3,-3.1,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+173,2015-05-01 16:00:00,2015-05-01 18:00:00,3,3,0,448.0,6.6,143909.0,12.1,4.1,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+174,2015-05-06 02:00:00,2015-05-07 04:00:00,27,20,15,479.0,32.5,178450.0,17.5,-11.4,-35.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+175,2015-05-08 04:00:00,2015-05-08 06:00:00,3,3,1,401.0,21.7,18382.0,4.5,-0.9,-15.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+176,2015-05-09 12:00:00,2015-05-09 13:00:00,2,2,1,400.0,20.8,40230.0,3.3,0.5,-35.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+177,2015-05-10 17:00:00,2015-05-11 02:00:00,10,8,0,363.0,12.4,70644.0,14.0,-9.7,-57.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+178,2015-05-11 23:00:00,2015-05-12 09:00:00,11,8,2,353.0,27.0,77897.0,13.2,-6.4,-82.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+179,2015-05-12 15:00:00,2015-05-15 03:00:00,61,57,16,731.0,20.2,532162.0,16.4,-9.1,-82.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+180,2015-05-15 07:00:00,2015-05-15 10:00:00,4,4,0,552.0,2.0,83185.0,3.1,-2.1,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+181,2015-05-18 08:00:00,2015-05-18 12:00:00,5,4,1,392.0,12.3,79482.0,14.2,-8.8,-48.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+182,2015-05-18 20:00:00,2015-05-19 14:00:00,19,19,4,529.0,10.5,238113.0,19.5,-11.0,-48.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+183,2015-05-20 08:00:00,2015-05-20 11:00:00,4,4,0,494.0,2.6,186649.0,5.7,-1.4,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+185,2015-05-26 15:00:00,2015-05-26 18:00:00,4,4,0,322.0,21.4,51901.0,10.9,-2.3,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+186,2015-06-06 01:00:00,2015-06-06 11:00:00,11,11,1,313.0,29.9,39289.0,7.2,-3.6,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+187,2015-06-07 09:00:00,2015-06-08 14:00:00,30,30,19,661.0,30.0,742945.0,20.5,-14.6,-67.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+188,2015-06-12 15:00:00,2015-06-12 19:00:00,5,5,1,462.0,21.8,89446.0,5.3,-1.0,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+189,2015-06-14 00:00:00,2015-06-14 02:00:00,3,3,0,484.0,13.2,94687.0,7.1,-2.2,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+190,2015-06-14 08:00:00,2015-06-14 16:00:00,9,5,2,589.0,12.8,316885.0,10.8,-4.7,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+192,2015-06-21 16:00:00,2015-06-21 23:00:00,8,8,6,349.0,41.7,63669.0,11.2,-0.9,-114.0,True,Intense Storm (-200 to -100 nT),Stream Interaction Region (SIR / CIR)
+193,2015-06-22 06:00:00,2015-06-23 17:00:00,36,31,26,742.0,40.4,1122590.0,37.7,-26.2,-198.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+194,2015-06-24 14:00:00,2015-06-25 01:00:00,12,11,5,737.0,4.8,800003.0,11.5,0.3,-81.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+195,2015-06-25 06:00:00,2015-06-25 12:00:00,7,4,5,663.0,8.6,233435.0,13.9,-5.6,-81.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+196,2015-06-27 04:00:00,2015-06-27 19:00:00,16,16,13,800.0,2.0,1830250.0,11.7,-3.5,-46.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+197,2015-06-28 07:00:00,2015-06-28 10:00:00,4,4,0,484.0,1.5,472783.0,5.2,-4.3,-46.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+198,2015-06-30 15:00:00,2015-06-30 22:00:00,8,8,0,369.0,19.1,25102.0,3.7,-2.7,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+199,2015-07-03 23:00:00,2015-07-04 00:00:00,2,2,0,313.0,11.7,17230.0,3.5,1.2,-64.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+200,2015-07-04 05:00:00,2015-07-05 05:00:00,25,24,14,575.0,37.4,433800.0,21.2,-13.9,-74.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+201,2015-07-10 16:00:00,2015-07-11 08:00:00,17,16,13,607.0,54.3,531505.0,20.2,-7.4,-35.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+205,2015-07-14 23:00:00,2015-07-15 02:00:00,4,4,1,557.0,3.2,548722.0,7.8,2.6,-23.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+206,2015-07-15 08:00:00,2015-07-15 09:00:00,2,2,0,551.0,2.4,394786.0,7.2,0.4,-23.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+207,2015-07-19 19:00:00,2015-07-21 15:00:00,45,40,9,390.0,41.5,207833.0,11.2,-4.8,-14.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+208,2015-07-22 11:00:00,2015-07-22 19:00:00,9,9,2,377.0,19.5,184824.0,11.6,-4.6,-72.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+209,2015-07-23 03:00:00,2015-07-23 07:00:00,5,5,0,459.0,7.0,115733.0,11.5,-10.9,-72.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+210,2015-07-30 06:00:00,2015-07-31 00:00:00,19,17,3,407.0,31.9,165566.0,14.7,-5.9,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+212,2015-07-31 14:00:00,2015-07-31 16:00:00,3,3,1,557.0,6.0,348664.0,11.0,-2.0,-35.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+213,2015-08-15 08:00:00,2015-08-15 18:00:00,11,10,9,484.0,34.2,316698.0,21.7,-14.8,-98.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+215,2015-08-23 00:00:00,2015-08-23 12:00:00,13,13,6,553.0,23.8,381541.0,13.2,-8.7,-57.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+216,2015-08-26 05:00:00,2015-08-26 09:00:00,5,5,0,415.0,23.6,37135.0,7.7,-5.8,-92.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+217,2015-08-27 04:00:00,2015-08-27 06:00:00,3,2,2,385.0,18.1,86944.0,13.2,-10.4,-103.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+218,2015-08-27 22:00:00,2015-08-27 23:00:00,2,2,1,349.0,16.8,29239.0,13.4,-9.3,-102.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+219,2015-08-28 08:00:00,2015-08-28 20:00:00,13,7,4,396.0,32.1,184528.0,16.3,-11.4,-102.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+220,2015-09-02 16:00:00,2015-09-02 17:00:00,2,2,0,391.0,17.6,25991.0,5.7,-3.3,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+222,2015-09-07 14:00:00,2015-09-07 15:00:00,2,0,2,588.0,5.5,224745.0,12.4,-10.2,-75.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+223,2015-09-08 01:00:00,2015-09-09 10:00:00,34,29,21,565.0,19.4,36969.0,21.3,-10.1,-105.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+224,2015-09-10 13:00:00,2015-09-11 11:00:00,23,22,14,612.0,44.6,396474.0,17.2,-10.8,-87.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+226,2015-09-19 06:00:00,2015-09-19 10:00:00,5,4,0,431.0,12.1,99936.0,9.4,-6.4,-75.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+227,2015-09-20 06:00:00,2015-09-20 20:00:00,15,13,4,558.0,9.0,594563.0,15.8,-7.0,-81.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+228,2015-10-01 01:00:00,2015-10-01 18:00:00,18,15,2,383.0,23.6,85112.0,11.5,-8.4,-48.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+232,2015-10-06 22:00:00,2015-10-08 15:00:00,42,41,17,775.0,29.4,573464.0,20.4,-11.3,-130.0,True,Intense Storm (-200 to -100 nT),Stream Interaction Region (SIR / CIR)
+233,2015-10-08 20:00:00,2015-10-09 02:00:00,7,7,1,756.0,2.8,283312.0,4.7,-0.9,-57.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+235,2015-10-17 21:00:00,2015-10-17 22:00:00,2,2,0,353.0,19.8,69134.0,5.1,-0.8,-56.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+236,2015-10-18 03:00:00,2015-10-18 08:00:00,6,6,2,404.0,24.8,102565.0,12.6,-10.8,-56.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+237,2015-10-21 08:00:00,2015-10-21 11:00:00,4,3,2,438.0,29.6,233682.0,10.9,-1.3,-25.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+238,2015-10-24 19:00:00,2015-10-24 22:00:00,4,4,3,498.0,17.4,326954.0,10.8,0.9,-10.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+239,2015-11-03 00:00:00,2015-11-03 19:00:00,20,20,15,715.0,137.2,988971.0,21.6,-5.3,-56.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+240,2015-11-04 04:00:00,2015-11-04 08:00:00,5,5,3,731.0,6.7,427448.0,8.9,-5.0,-56.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+242,2015-11-06 18:00:00,2015-11-07 08:00:00,15,10,13,677.0,7.8,657226.0,19.1,-9.8,-87.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+243,2015-11-07 12:00:00,2015-11-08 04:00:00,17,17,2,561.0,3.5,82278.0,19.4,-4.6,-76.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+244,2015-11-08 18:00:00,2015-11-08 20:00:00,3,3,0,525.0,3.7,286729.0,7.2,-5.5,-55.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+245,2015-11-09 20:00:00,2015-11-10 22:00:00,27,25,4,720.0,5.6,442814.0,11.8,-6.3,-56.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+246,2015-11-11 05:00:00,2015-11-11 07:00:00,3,3,0,703.0,2.1,256068.0,4.3,-2.0,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+247,2015-11-13 12:00:00,2015-11-13 14:00:00,3,2,2,410.0,25.8,63556.0,9.8,-6.5,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+248,2015-11-13 18:00:00,2015-11-13 20:00:00,3,3,0,468.0,7.7,281574.0,8.4,-2.6,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+249,2015-11-18 20:00:00,2015-11-19 00:00:00,5,1,5,487.0,14.9,225017.0,12.7,-10.1,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+251,2015-11-26 22:00:00,2015-11-27 17:00:00,20,19,1,309.0,31.1,54868.0,9.5,-8.1,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+252,2015-11-28 05:00:00,2015-11-28 21:00:00,17,16,1,326.0,26.8,66065.0,12.5,-6.7,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+253,2015-11-29 05:00:00,2015-11-29 07:00:00,3,3,1,421.0,12.2,178825.0,15.1,2.5,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+254,2015-11-29 11:00:00,2015-11-29 13:00:00,3,3,0,422.0,18.2,131013.0,7.6,-0.5,-42.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+255,2015-11-29 19:00:00,2015-11-30 10:00:00,16,12,7,533.0,31.0,298163.0,11.9,-6.5,-42.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+256,2015-12-01 17:00:00,2015-12-01 19:00:00,3,2,1,554.0,5.5,268388.0,8.2,-5.6,-34.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+258,2015-12-07 07:00:00,2015-12-07 13:00:00,7,6,4,655.0,7.6,525835.0,11.9,-2.6,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+259,2015-12-14 14:00:00,2015-12-14 21:00:00,8,5,8,514.0,37.9,285498.0,13.8,-12.1,-55.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+260,2015-12-16 03:00:00,2015-12-16 04:00:00,2,2,0,599.0,2.1,411896.0,5.5,0.5,-32.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+261,2015-12-19 16:00:00,2015-12-21 17:00:00,50,49,32,496.0,62.7,246769.0,19.5,-18.7,-166.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+262,2015-12-21 23:00:00,2015-12-22 02:00:00,4,4,0,439.0,16.7,179040.0,10.8,-1.9,-49.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+264,2015-12-31 02:00:00,2016-01-01 08:00:00,31,24,14,481.0,25.5,298118.0,16.9,-15.9,-116.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+266,2016-01-05 05:00:00,2016-01-05 10:00:00,6,6,0,408.0,18.8,69904.0,10.0,-0.1,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+267,2016-01-05 14:00:00,2016-01-06 02:00:00,13,7,4,610.0,11.7,338639.0,16.1,-6.4,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+268,2016-01-11 16:00:00,2016-01-12 16:00:00,25,23,5,606.0,4.6,762682.0,10.5,-5.0,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+270,2016-01-13 02:00:00,2016-01-13 04:00:00,3,3,0,571.0,4.1,327483.0,7.4,-0.5,-28.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+271,2016-01-19 00:00:00,2016-01-21 11:00:00,60,56,20,504.0,28.3,390606.0,19.2,-11.9,-101.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+273,2016-01-27 02:00:00,2016-01-27 03:00:00,2,2,0,350.0,22.3,18949.0,4.7,1.2,-7.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+274,2016-01-31 02:00:00,2016-01-31 03:00:00,2,2,0,281.0,21.6,14511.0,7.3,-3.3,-48.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+278,2016-02-02 05:00:00,2016-02-02 22:00:00,18,16,6,347.0,40.8,55998.0,10.1,-7.5,-57.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+279,2016-02-08 08:00:00,2016-02-08 12:00:00,5,5,0,454.0,6.6,297264.0,6.3,-1.0,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+280,2016-02-09 09:00:00,2016-02-09 14:00:00,6,3,2,422.0,12.1,265692.0,14.4,-8.9,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+281,2016-02-12 04:00:00,2016-02-12 05:00:00,2,2,0,358.0,10.9,36531.0,15.1,1.5,-42.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+282,2016-02-12 18:00:00,2016-02-13 07:00:00,14,11,14,390.0,35.4,239414.0,18.5,-1.7,-16.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+283,2016-02-16 01:00:00,2016-02-17 13:00:00,37,35,15,639.0,30.8,433553.0,15.0,-8.7,-65.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+284,2016-02-17 20:00:00,2016-02-19 13:00:00,42,42,0,649.0,4.5,281350.0,9.0,-6.3,-62.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+286,2016-02-25 05:00:00,2016-02-25 11:00:00,7,6,0,323.0,21.1,22506.0,7.2,-3.0,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+287,2016-02-25 20:00:00,2016-02-25 22:00:00,3,3,1,340.0,22.8,93703.0,10.6,-1.7,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+288,2016-02-29 19:00:00,2016-03-01 07:00:00,13,12,0,379.0,24.9,103060.0,12.3,-4.7,-9.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+290,2016-03-05 22:00:00,2016-03-07 03:00:00,30,30,18,542.0,32.0,489564.0,20.1,-12.5,-99.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+292,2016-03-10 16:00:00,2016-03-11 20:00:00,29,28,15,554.0,61.6,366145.0,22.9,-8.1,-23.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+293,2016-03-14 17:00:00,2016-03-15 04:00:00,12,12,7,563.0,52.8,608078.0,19.7,-5.8,-50.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+295,2016-03-16 12:00:00,2016-03-16 21:00:00,10,8,0,553.0,4.6,397826.0,9.6,-6.8,-56.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+296,2016-03-21 14:00:00,2016-03-21 15:00:00,2,2,0,434.0,13.8,41495.0,3.1,-1.4,-13.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+297,2016-03-22 08:00:00,2016-03-22 11:00:00,4,3,1,437.0,15.4,86633.0,5.4,-0.6,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+299,2016-03-26 22:00:00,2016-03-27 02:00:00,5,3,0,403.0,19.6,96612.0,10.5,-2.0,-6.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+300,2016-04-02 13:00:00,2016-04-02 21:00:00,9,9,6,486.0,39.1,317297.0,14.6,-9.8,-59.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+301,2016-04-07 10:00:00,2016-04-07 21:00:00,12,10,3,390.0,28.7,54149.0,12.1,-11.7,-62.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+302,2016-04-08 01:00:00,2016-04-08 07:00:00,7,6,2,368.0,22.6,110379.0,11.7,-1.2,-56.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+303,2016-04-10 11:00:00,2016-04-10 14:00:00,4,3,1,372.0,23.3,65837.0,8.7,1.9,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+306,2016-04-12 16:00:00,2016-04-13 10:00:00,19,16,9,617.0,39.3,502162.0,15.3,-8.0,-56.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+307,2016-04-13 14:00:00,2016-04-13 19:00:00,6,6,0,562.0,3.0,322472.0,6.8,-4.9,-60.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+311,2016-04-17 17:00:00,2016-04-18 00:00:00,8,8,7,402.0,40.5,19629.0,12.3,-3.0,-16.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+312,2016-04-22 14:00:00,2016-04-22 20:00:00,7,5,0,587.0,6.3,337521.0,11.6,-3.4,-14.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+313,2016-04-30 04:00:00,2016-04-30 07:00:00,4,4,0,348.0,24.7,28568.0,4.1,-0.2,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+314,2016-05-06 18:00:00,2016-05-06 20:00:00,3,3,3,401.0,28.9,68827.0,10.1,-8.2,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+315,2016-05-08 01:00:00,2016-05-08 21:00:00,21,20,19,655.0,19.6,776526.0,16.3,-11.4,-95.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+316,2016-05-14 09:00:00,2016-05-14 14:00:00,6,6,0,354.0,19.9,59145.0,8.4,-5.3,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+317,2016-05-14 19:00:00,2016-05-15 02:00:00,8,7,6,371.0,41.0,130063.0,13.0,-6.4,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+319,2016-05-21 22:00:00,2016-05-22 02:00:00,5,3,2,594.0,2.6,433107.0,9.5,0.3,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+320,2016-05-26 20:00:00,2016-05-27 03:00:00,8,8,0,370.0,19.2,22139.0,6.9,-4.8,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+322,2016-06-04 21:00:00,2016-06-05 23:00:00,27,25,17,612.0,56.4,532731.0,17.3,-8.0,-41.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+324,2016-06-10 10:00:00,2016-06-10 21:00:00,12,12,0,370.0,22.1,94325.0,12.3,-3.7,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+325,2016-06-12 03:00:00,2016-06-12 06:00:00,4,4,1,474.0,6.9,405547.0,10.4,-0.4,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+326,2016-06-14 17:00:00,2016-06-14 23:00:00,7,4,5,590.0,17.5,342490.0,14.2,-7.5,-17.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+327,2016-06-15 16:00:00,2016-06-15 17:00:00,2,0,2,572.0,8.3,300700.0,10.5,4.1,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+329,2016-06-22 16:00:00,2016-06-22 21:00:00,6,6,1,379.0,26.8,48156.0,13.1,-3.6,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+331,2016-06-23 15:00:00,2016-06-23 17:00:00,3,1,1,453.0,9.3,199833.0,9.0,-6.7,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+332,2016-06-30 17:00:00,2016-06-30 22:00:00,6,6,0,372.0,19.1,50672.0,7.6,-5.6,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+333,2016-07-02 14:00:00,2016-07-03 01:00:00,12,12,6,405.0,43.9,248875.0,12.2,-2.4,-1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+334,2016-07-06 14:00:00,2016-07-08 02:00:00,37,36,6,535.0,38.7,304397.0,13.2,-5.9,-29.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+335,2016-07-12 08:00:00,2016-07-12 09:00:00,2,1,1,558.0,5.0,239340.0,8.6,-6.8,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+337,2016-07-20 00:00:00,2016-07-20 17:00:00,18,14,15,569.0,43.8,597173.0,27.3,-6.8,-26.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+338,2016-07-24 16:00:00,2016-07-25 02:00:00,11,8,1,450.0,18.8,151412.0,11.3,-5.6,-38.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+339,2016-07-27 16:00:00,2016-07-29 07:00:00,40,34,19,595.0,47.6,400498.0,16.4,-7.2,-31.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+340,2016-08-02 06:00:00,2016-08-03 13:00:00,32,31,24,515.0,44.3,524484.0,24.6,-14.9,-52.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+341,2016-08-16 12:00:00,2016-08-17 06:00:00,19,19,5,336.0,32.3,47996.0,9.4,-5.4,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+342,2016-08-21 05:00:00,2016-08-21 19:00:00,15,15,1,390.0,21.9,201048.0,13.4,-3.3,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+343,2016-08-23 11:00:00,2016-08-24 05:00:00,19,17,6,584.0,16.0,383164.0,14.8,-10.8,-73.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+344,2016-08-29 01:00:00,2016-08-29 14:00:00,14,14,0,360.0,23.2,44852.0,6.3,-2.8,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+345,2016-08-29 20:00:00,2016-08-30 01:00:00,6,6,0,352.0,16.9,54466.0,7.8,-4.6,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+346,2016-09-01 18:00:00,2016-09-02 14:00:00,21,20,0,645.0,6.7,335064.0,9.2,-5.9,-59.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+347,2016-09-02 18:00:00,2016-09-02 20:00:00,3,3,0,640.0,4.0,309619.0,7.5,-1.0,-51.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+348,2016-09-03 05:00:00,2016-09-03 07:00:00,3,3,0,678.0,4.8,340112.0,7.3,-1.9,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+350,2016-09-04 03:00:00,2016-09-04 04:00:00,2,2,0,702.0,3.1,261929.0,5.2,0.0,-39.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+351,2016-09-04 17:00:00,2016-09-04 18:00:00,2,2,0,657.0,2.8,263741.0,5.6,-0.2,-32.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+352,2016-09-12 01:00:00,2016-09-12 13:00:00,13,9,2,343.0,27.0,29128.0,11.3,-0.7,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+353,2016-09-14 06:00:00,2016-09-14 08:00:00,3,3,0,305.0,26.8,20122.0,7.0,-2.7,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+354,2016-09-17 09:00:00,2016-09-17 13:00:00,5,5,0,327.0,20.2,50855.0,8.6,2.3,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+355,2016-09-19 15:00:00,2016-09-20 14:00:00,24,23,12,727.0,24.9,492311.0,19.9,-3.0,-31.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+357,2016-09-25 08:00:00,2016-09-25 11:00:00,4,4,0,356.0,21.5,50056.0,10.3,-7.7,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+359,2016-09-27 19:00:00,2016-09-28 01:00:00,7,5,4,695.0,8.1,437965.0,10.0,-2.1,-51.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+360,2016-09-28 15:00:00,2016-09-28 20:00:00,6,6,0,692.0,4.5,346841.0,6.9,-3.5,-65.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+362,2016-09-29 06:00:00,2016-09-29 16:00:00,11,7,3,705.0,4.3,378502.0,8.1,-5.2,-65.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+363,2016-10-10 14:00:00,2016-10-10 19:00:00,6,6,0,377.0,16.4,54539.0,7.2,-3.9,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+364,2016-10-10 23:00:00,2016-10-11 00:00:00,2,2,0,377.0,13.9,38727.0,6.8,3.0,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+365,2016-10-12 23:00:00,2016-10-15 04:00:00,54,52,20,480.0,30.5,275899.0,24.1,-20.8,-110.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+367,2016-10-16 08:00:00,2016-10-16 09:00:00,2,2,1,658.0,5.3,327894.0,6.8,0.3,-27.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+368,2016-10-22 08:00:00,2016-10-22 10:00:00,3,3,0,350.0,17.3,34284.0,6.0,-2.1,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+369,2016-10-22 21:00:00,2016-10-22 22:00:00,2,2,0,366.0,18.8,26206.0,4.0,-1.1,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+370,2016-10-25 09:00:00,2016-10-25 21:00:00,13,13,11,721.0,25.8,600898.0,15.8,-6.7,-65.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+371,2016-10-29 08:00:00,2016-10-29 09:00:00,2,2,0,662.0,4.5,322104.0,5.9,-1.9,-56.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+374,2016-11-09 07:00:00,2016-11-09 20:00:00,14,14,1,351.0,30.9,80934.0,8.8,-6.4,-60.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+375,2016-11-10 02:00:00,2016-11-10 10:00:00,9,8,1,372.0,12.9,43369.0,11.8,-7.0,-60.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+376,2016-11-10 14:00:00,2016-11-10 21:00:00,8,8,3,435.0,24.8,184585.0,12.8,-10.5,-60.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+377,2016-11-12 00:00:00,2016-11-12 16:00:00,17,17,7,702.0,12.9,373972.0,14.9,-2.0,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+378,2016-11-13 03:00:00,2016-11-13 04:00:00,2,2,0,726.0,3.4,284715.0,5.3,0.2,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+379,2016-11-22 13:00:00,2016-11-22 19:00:00,7,7,1,477.0,11.3,204869.0,12.6,-4.2,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+380,2016-11-24 12:00:00,2016-11-24 23:00:00,12,8,0,536.0,10.2,320005.0,10.9,-6.0,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+381,2016-11-25 03:00:00,2016-11-25 08:00:00,6,6,1,644.0,2.5,536956.0,10.7,-4.7,-45.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+382,2016-11-25 18:00:00,2016-11-25 19:00:00,2,2,0,659.0,2.1,315727.0,6.0,-2.0,-31.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+383,2016-12-04 16:00:00,2016-12-05 03:00:00,12,12,0,286.0,32.4,19955.0,5.7,-2.8,3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+384,2016-12-05 13:00:00,2016-12-05 16:00:00,4,4,0,322.0,21.6,23898.0,3.0,-2.1,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+385,2016-12-06 04:00:00,2016-12-06 13:00:00,10,9,0,350.0,20.3,56996.0,9.8,-9.5,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+386,2016-12-07 14:00:00,2016-12-08 16:00:00,27,20,16,594.0,50.0,521679.0,17.1,-5.6,-23.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+387,2016-12-09 05:00:00,2016-12-09 18:00:00,14,8,7,710.0,5.7,392508.0,12.1,-3.2,-39.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+388,2016-12-17 13:00:00,2016-12-17 15:00:00,3,3,0,369.0,16.6,47280.0,5.0,-1.4,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+389,2016-12-17 20:00:00,2016-12-17 23:00:00,4,4,1,391.0,21.8,56190.0,10.6,-6.3,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+391,2016-12-21 05:00:00,2016-12-21 19:00:00,15,11,9,664.0,11.2,479284.0,12.8,-6.4,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+393,2016-12-31 05:00:00,2016-12-31 20:00:00,16,15,9,556.0,57.8,463344.0,18.3,-9.1,-31.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+394,2017-01-03 06:00:00,2017-01-03 10:00:00,5,4,4,470.0,28.4,185277.0,10.5,-4.9,-25.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+395,2017-01-04 04:00:00,2017-01-04 14:00:00,11,11,4,507.0,29.6,263972.0,13.9,-0.7,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+396,2017-01-05 02:00:00,2017-01-05 04:00:00,3,2,1,534.0,10.0,183655.0,9.7,-3.2,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+397,2017-01-05 12:00:00,2017-01-05 23:00:00,12,7,10,717.0,7.5,509518.0,9.9,-4.2,-32.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+399,2017-01-16 19:00:00,2017-01-16 22:00:00,4,4,0,307.0,21.9,17739.0,4.8,-0.8,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+400,2017-01-17 13:00:00,2017-01-18 14:00:00,26,24,8,558.0,46.7,294855.0,15.9,-5.2,-32.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+401,2017-01-26 09:00:00,2017-01-27 06:00:00,22,18,11,636.0,23.0,580370.0,14.1,-7.0,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+402,2017-01-30 08:00:00,2017-01-30 12:00:00,5,5,1,411.0,22.8,39144.0,6.0,-0.7,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+403,2017-01-31 02:00:00,2017-01-31 17:00:00,16,15,12,750.0,8.9,500528.0,16.8,-5.0,-42.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+404,2017-02-13 18:00:00,2017-02-14 06:00:00,13,13,0,332.0,18.6,24094.0,5.4,-2.8,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+406,2017-02-15 12:00:00,2017-02-15 13:00:00,2,2,0,308.0,15.9,19267.0,2.7,-0.3,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+407,2017-02-15 23:00:00,2017-02-16 06:00:00,8,8,0,319.0,27.9,20664.0,6.7,-3.0,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+408,2017-02-16 15:00:00,2017-02-16 18:00:00,4,2,1,407.0,19.9,87889.0,7.2,-1.2,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+409,2017-02-23 12:00:00,2017-02-24 03:00:00,16,13,5,599.0,12.6,412812.0,11.0,-2.6,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+410,2017-02-27 12:00:00,2017-02-27 16:00:00,5,5,0,362.0,16.9,37848.0,5.2,-0.8,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+411,2017-02-28 23:00:00,2017-03-01 19:00:00,21,20,11,649.0,22.2,470838.0,17.4,-6.1,-62.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+412,2017-03-15 10:00:00,2017-03-15 13:00:00,4,4,0,373.0,21.3,59911.0,9.0,-0.1,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+413,2017-03-21 01:00:00,2017-03-22 04:00:00,28,27,23,626.0,40.2,491499.0,15.0,-4.2,-38.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+414,2017-03-23 21:00:00,2017-03-24 02:00:00,6,5,4,645.0,5.4,447747.0,8.9,1.0,-10.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+415,2017-03-26 22:00:00,2017-03-27 15:00:00,18,17,12,594.0,26.6,416210.0,15.3,-8.6,-71.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+416,2017-04-04 03:00:00,2017-04-05 00:00:00,22,22,3,440.0,19.5,328241.0,16.2,-10.6,-66.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+417,2017-04-05 04:00:00,2017-04-05 13:00:00,10,8,0,406.0,19.5,87334.0,7.6,-4.0,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+418,2017-04-05 17:00:00,2017-04-05 19:00:00,3,3,1,424.0,19.7,74954.0,10.4,3.0,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+421,2017-04-11 10:00:00,2017-04-11 12:00:00,3,3,1,439.0,17.8,70509.0,4.7,-2.1,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+422,2017-04-18 16:00:00,2017-04-20 10:00:00,43,41,10,559.0,41.4,349482.0,15.3,-6.8,-54.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+423,2017-04-21 16:00:00,2017-04-24 12:00:00,69,66,10,761.0,12.8,411302.0,13.1,-5.6,-64.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+424,2017-04-26 04:00:00,2017-04-26 05:00:00,2,2,0,570.0,2.8,269877.0,3.5,-0.3,-38.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+425,2017-05-04 19:00:00,2017-05-04 20:00:00,2,2,1,354.0,22.4,26306.0,6.3,0.2,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+426,2017-05-09 14:00:00,2017-05-09 16:00:00,3,3,1,379.0,28.4,32459.0,4.1,-0.4,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+427,2017-05-14 04:00:00,2017-05-14 11:00:00,8,8,6,314.0,65.3,32364.0,6.4,-2.9,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+429,2017-05-15 05:00:00,2017-05-15 09:00:00,5,5,4,354.0,38.8,45254.0,9.0,-5.1,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+430,2017-05-15 14:00:00,2017-05-16 10:00:00,21,20,5,608.0,12.7,389230.0,14.9,-0.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+432,2017-05-19 23:00:00,2017-05-21 21:00:00,47,46,4,733.0,6.9,623869.0,12.4,-4.7,-44.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+433,2017-05-27 16:00:00,2017-05-29 00:00:00,33,31,12,401.0,62.1,102760.0,22.8,-19.5,-146.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+434,2017-05-29 08:00:00,2017-05-29 19:00:00,12,10,3,387.0,20.3,779693.0,16.5,-11.6,-42.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+435,2017-05-30 10:00:00,2017-05-30 20:00:00,11,11,1,539.0,1.8,314843.0,8.2,0.2,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+436,2017-06-01 16:00:00,2017-06-01 18:00:00,3,3,3,376.0,38.2,42760.0,6.2,0.8,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+437,2017-06-03 09:00:00,2017-06-03 15:00:00,7,5,4,412.0,28.0,40470.0,12.1,-10.5,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+438,2017-06-03 19:00:00,2017-06-03 20:00:00,2,2,0,480.0,5.1,214787.0,7.4,1.6,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+439,2017-06-10 12:00:00,2017-06-10 15:00:00,4,4,0,303.0,21.7,21685.0,5.0,0.3,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+440,2017-06-11 05:00:00,2017-06-11 06:00:00,2,2,0,292.0,20.1,27719.0,5.0,-3.4,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+441,2017-06-11 12:00:00,2017-06-11 19:00:00,8,5,7,418.0,31.5,114062.0,12.7,-8.3,-10.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+443,2017-06-12 20:00:00,2017-06-13 02:00:00,7,6,0,527.0,4.4,234291.0,6.8,-1.6,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+444,2017-06-16 04:00:00,2017-06-16 22:00:00,19,19,9,623.0,48.6,486341.0,13.7,-6.5,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+445,2017-06-17 20:00:00,2017-06-17 22:00:00,3,3,0,556.0,5.6,222022.0,6.5,-2.7,-27.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+446,2017-06-18 03:00:00,2017-06-18 05:00:00,3,3,0,587.0,3.9,235259.0,6.4,1.7,-22.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+447,2017-06-22 21:00:00,2017-06-23 04:00:00,8,8,1,346.0,20.6,34702.0,3.8,-2.0,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+448,2017-07-01 04:00:00,2017-07-01 09:00:00,6,5,0,357.0,20.7,58195.0,9.0,-5.9,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+449,2017-07-01 17:00:00,2017-07-02 11:00:00,19,18,7,494.0,17.7,200962.0,18.2,-8.4,-23.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+450,2017-07-09 01:00:00,2017-07-10 01:00:00,25,22,10,567.0,57.3,330596.0,13.5,-10.3,-33.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+451,2017-07-10 22:00:00,2017-07-11 04:00:00,7,7,2,608.0,6.9,427344.0,9.7,0.3,-19.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+452,2017-07-16 06:00:00,2017-07-16 23:00:00,18,18,15,625.0,43.8,353836.0,23.7,-20.2,-71.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+453,2017-07-17 05:00:00,2017-07-18 12:00:00,32,31,2,606.0,4.5,939749.0,12.6,-6.5,-69.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+454,2017-07-20 08:00:00,2017-07-20 13:00:00,6,5,0,395.0,16.6,59739.0,8.1,0.9,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+457,2017-07-21 11:00:00,2017-07-21 13:00:00,3,2,2,715.0,2.2,564511.0,6.1,0.0,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+458,2017-07-31 22:00:00,2017-08-01 20:00:00,23,19,1,455.0,25.3,224602.0,9.8,-2.3,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+459,2017-08-02 02:00:00,2017-08-02 04:00:00,3,3,0,406.0,3.4,58714.0,9.2,4.1,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+460,2017-08-03 16:00:00,2017-08-04 15:00:00,24,22,19,711.0,43.8,552593.0,18.6,-8.9,-33.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+461,2017-08-11 02:00:00,2017-08-11 03:00:00,2,2,0,380.0,13.3,30009.0,3.1,-1.7,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+463,2017-08-12 01:00:00,2017-08-12 12:00:00,12,12,1,572.0,6.1,385588.0,11.6,0.3,-11.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+466,2017-08-17 07:00:00,2017-08-17 15:00:00,9,8,1,514.0,12.7,263265.0,12.5,-7.4,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+467,2017-08-19 13:00:00,2017-08-19 17:00:00,5,4,0,736.0,4.0,353453.0,5.9,-2.8,-41.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+469,2017-08-27 15:00:00,2017-08-27 19:00:00,5,3,0,345.0,8.9,41310.0,9.3,-8.0,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+470,2017-08-29 17:00:00,2017-08-29 21:00:00,5,5,3,363.0,33.2,77821.0,9.7,-4.5,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+471,2017-08-31 03:00:00,2017-08-31 12:00:00,10,9,7,636.0,78.8,905601.0,20.8,-6.8,-68.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+474,2017-09-04 18:00:00,2017-09-04 19:00:00,2,2,0,500.0,11.1,169515.0,6.7,-2.2,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+475,2017-09-07 00:00:00,2017-09-08 16:00:00,41,37,32,817.0,13.9,3381460.0,27.3,-24.2,-148.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+477,2017-09-12 20:00:00,2017-09-13 02:00:00,7,7,7,621.0,16.8,597547.0,13.7,-6.8,-56.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+478,2017-09-14 02:00:00,2017-09-14 04:00:00,3,2,0,370.0,12.3,91025.0,7.0,-1.8,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+479,2017-09-14 09:00:00,2017-09-14 20:00:00,12,10,9,611.0,45.7,358339.0,19.9,-9.1,-55.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+480,2017-09-24 10:00:00,2017-09-24 23:00:00,14,14,4,350.0,35.8,69433.0,9.7,-4.7,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+482,2017-09-26 20:00:00,2017-09-28 09:00:00,38,36,25,683.0,49.9,417269.0,14.2,-11.0,-98.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+484,2017-10-10 23:00:00,2017-10-11 09:00:00,11,8,0,394.0,16.9,139076.0,9.0,-7.2,-52.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+485,2017-10-11 22:00:00,2017-10-12 00:00:00,3,1,1,499.0,11.5,265543.0,11.6,-5.8,-52.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+486,2017-10-13 20:00:00,2017-10-14 14:00:00,19,19,0,713.0,5.2,326945.0,7.5,-4.4,-70.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+488,2017-10-21 07:00:00,2017-10-21 12:00:00,6,3,2,377.0,28.5,84134.0,8.2,-2.7,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+489,2017-10-24 09:00:00,2017-10-24 16:00:00,8,5,8,527.0,45.2,275419.0,13.4,-5.2,-33.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+491,2017-10-25 00:00:00,2017-10-25 01:00:00,2,2,0,603.0,7.3,297372.0,8.3,-1.6,-33.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+493,2017-11-01 08:00:00,2017-11-02 16:00:00,33,26,0,379.0,20.0,148009.0,12.6,-4.2,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+494,2017-11-07 00:00:00,2017-11-08 01:00:00,26,25,18,655.0,45.8,445231.0,16.1,-11.0,-82.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+495,2017-11-10 07:00:00,2017-11-10 08:00:00,2,2,0,636.0,4.2,268583.0,5.4,-2.0,-55.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+496,2017-11-15 10:00:00,2017-11-15 11:00:00,2,2,1,385.0,19.0,49441.0,5.6,-3.6,-38.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+497,2017-11-15 15:00:00,2017-11-16 01:00:00,11,9,6,477.0,30.6,273840.0,14.2,-2.3,-38.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+498,2017-11-20 16:00:00,2017-11-21 12:00:00,21,20,8,603.0,25.6,319091.0,13.1,-6.7,-55.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+499,2017-11-27 03:00:00,2017-11-27 06:00:00,4,4,0,348.0,25.2,43644.0,8.1,-4.9,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+500,2017-11-27 15:00:00,2017-11-27 17:00:00,3,3,1,480.0,7.6,432074.0,7.9,-1.2,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+502,2017-12-04 11:00:00,2017-12-05 00:00:00,14,13,9,417.0,38.0,264623.0,12.2,-11.1,-51.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+503,2017-12-05 07:00:00,2017-12-05 20:00:00,14,9,6,577.0,13.5,372424.0,12.1,-6.3,-51.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+504,2017-12-11 04:00:00,2017-12-11 17:00:00,14,11,1,487.0,21.5,275803.0,10.9,-6.0,-22.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+505,2017-12-15 12:00:00,2017-12-15 14:00:00,3,2,0,354.0,16.4,27185.0,3.5,-1.3,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+506,2017-12-16 22:00:00,2017-12-18 06:00:00,33,30,8,643.0,25.6,402460.0,11.7,-7.9,-28.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+507,2017-12-18 10:00:00,2017-12-18 11:00:00,2,2,0,629.0,3.9,266460.0,5.1,-2.4,-27.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+508,2017-12-18 23:00:00,2017-12-19 04:00:00,6,6,0,576.0,4.2,309659.0,7.9,1.3,-23.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+509,2017-12-23 03:00:00,2017-12-23 10:00:00,8,8,0,341.0,19.6,44226.0,6.8,-4.6,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+510,2017-12-24 04:00:00,2017-12-24 18:00:00,15,14,4,566.0,17.3,290361.0,13.0,-4.0,-25.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+511,2017-12-31 16:00:00,2018-01-01 08:00:00,17,16,5,446.0,29.7,257368.0,11.0,-6.1,-19.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+512,2018-01-07 22:00:00,2018-01-08 03:00:00,6,6,0,296.0,24.4,19908.0,4.1,0.5,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+513,2018-01-08 07:00:00,2018-01-09 00:00:00,18,18,11,508.0,49.6,363631.0,17.6,-6.9,-17.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+514,2018-01-13 08:00:00,2018-01-14 07:00:00,24,22,12,584.0,32.4,432584.0,12.0,-7.2,-20.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+515,2018-01-19 07:00:00,2018-01-19 08:00:00,2,2,0,365.0,10.4,38587.0,9.2,-5.0,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+516,2018-01-21 09:00:00,2018-01-21 14:00:00,6,5,1,483.0,14.1,155920.0,11.1,-4.4,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+517,2018-01-22 01:00:00,2018-01-22 04:00:00,4,3,0,538.0,6.3,206430.0,7.2,-2.1,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+518,2018-01-22 09:00:00,2018-01-22 10:00:00,2,2,0,540.0,3.1,191447.0,4.5,0.3,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+520,2018-01-24 23:00:00,2018-01-25 01:00:00,3,2,0,406.0,12.3,158245.0,9.2,-6.9,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+522,2018-02-10 11:00:00,2018-02-10 12:00:00,2,2,0,347.0,22.5,35850.0,6.6,-2.8,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+523,2018-02-15 10:00:00,2018-02-15 14:00:00,5,5,0,369.0,25.7,65772.0,6.5,-1.5,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+525,2018-02-16 01:00:00,2018-02-16 15:00:00,15,15,5,381.0,27.2,91030.0,14.3,-3.4,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+527,2018-02-18 18:00:00,2018-02-19 05:00:00,12,10,0,619.0,3.9,252003.0,5.9,-3.6,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+528,2018-02-19 12:00:00,2018-02-19 13:00:00,2,2,0,563.0,3.1,208066.0,6.8,-0.8,-28.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+529,2018-02-19 17:00:00,2018-02-20 01:00:00,9,7,0,561.0,3.2,199854.0,5.6,-3.2,-28.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+530,2018-02-23 08:00:00,2018-02-23 12:00:00,5,5,1,547.0,8.6,227604.0,6.5,-4.5,-38.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+531,2018-02-27 04:00:00,2018-02-27 17:00:00,14,14,0,551.0,9.9,258215.0,9.6,-7.2,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+532,2018-03-03 08:00:00,2018-03-03 09:00:00,2,2,0,322.0,20.8,20118.0,5.1,-1.9,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+533,2018-03-03 19:00:00,2018-03-04 05:00:00,11,10,6,387.0,34.1,266816.0,11.0,-3.7,-15.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+534,2018-03-06 11:00:00,2018-03-06 12:00:00,2,2,0,371.0,17.7,38290.0,2.9,-0.4,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+535,2018-03-09 19:00:00,2018-03-11 03:00:00,33,31,6,453.0,29.6,202470.0,15.5,-9.2,-39.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+536,2018-03-14 13:00:00,2018-03-14 14:00:00,2,2,0,348.0,16.7,54288.0,5.9,-2.3,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+538,2018-03-16 15:00:00,2018-03-16 19:00:00,5,5,0,450.0,7.9,102058.0,12.4,-6.2,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+539,2018-03-18 15:00:00,2018-03-19 01:00:00,11,11,0,582.0,6.8,323423.0,10.0,-6.9,-45.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+540,2018-03-22 18:00:00,2018-03-22 19:00:00,2,2,0,346.0,18.7,28580.0,7.1,-6.2,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+541,2018-03-29 15:00:00,2018-03-29 16:00:00,2,2,1,367.0,25.7,30749.0,5.8,0.1,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+542,2018-04-10 03:00:00,2018-04-10 05:00:00,3,3,0,510.0,6.2,268237.0,8.5,-4.4,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+543,2018-04-11 00:00:00,2018-04-11 05:00:00,6,5,0,580.0,5.3,255659.0,5.9,-3.0,-29.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+544,2018-04-20 00:00:00,2018-04-21 16:00:00,41,40,19,629.0,61.6,624440.0,20.1,-13.5,-78.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+545,2018-04-26 06:00:00,2018-04-26 13:00:00,8,6,0,359.0,19.2,37489.0,5.9,-1.3,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+546,2018-04-27 16:00:00,2018-04-27 21:00:00,6,6,0,381.0,19.0,57671.0,5.2,-1.1,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+547,2018-05-04 16:00:00,2018-05-04 19:00:00,4,4,0,352.0,15.7,22150.0,3.3,-1.0,-41.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+548,2018-05-05 11:00:00,2018-05-09 19:00:00,105,105,11,669.0,36.1,584653.0,15.9,-6.8,-55.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+549,2018-05-13 11:00:00,2018-05-13 17:00:00,7,7,1,435.0,19.2,97992.0,10.4,-1.1,-21.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+550,2018-05-16 14:00:00,2018-05-16 15:00:00,2,2,0,325.0,15.0,16494.0,4.7,-1.3,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+551,2018-05-17 01:00:00,2018-05-17 16:00:00,16,16,3,401.0,29.3,334384.0,9.6,-7.2,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+552,2018-05-22 13:00:00,2018-05-22 22:00:00,10,10,3,344.0,28.4,71740.0,8.2,-1.7,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+553,2018-05-23 07:00:00,2018-05-23 10:00:00,4,3,0,449.0,10.8,217224.0,10.3,-2.6,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+555,2018-05-31 15:00:00,2018-06-03 01:00:00,59,59,4,695.0,23.0,344688.0,12.9,-6.9,-45.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+556,2018-06-03 12:00:00,2018-06-03 20:00:00,9,9,0,707.0,2.6,234798.0,4.2,-1.7,-25.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+557,2018-06-06 18:00:00,2018-06-07 10:00:00,17,17,0,440.0,12.4,34010.0,10.9,-6.6,-23.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+558,2018-06-17 18:00:00,2018-06-18 19:00:00,26,25,8,526.0,28.5,312609.0,19.8,-11.4,-35.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+559,2018-06-23 02:00:00,2018-06-23 21:00:00,20,17,2,476.0,13.9,219437.0,14.0,-10.7,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+561,2018-06-25 17:00:00,2018-06-26 02:00:00,10,10,0,427.0,19.7,36189.0,9.0,-8.0,-47.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+562,2018-06-26 07:00:00,2018-06-27 02:00:00,20,19,2,626.0,15.2,349453.0,11.5,-4.0,-39.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+563,2018-07-05 15:00:00,2018-07-05 21:00:00,7,6,2,442.0,19.7,59102.0,12.2,-6.1,-26.0,False,Non-Geoeffective (> -30 nT),ICME / Magnetic Cloud (Unlisted)
+564,2018-07-10 09:00:00,2018-07-11 00:00:00,16,16,3,396.0,32.0,27692.0,11.1,-2.7,-5.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+565,2018-07-11 04:00:00,2018-07-11 08:00:00,5,3,0,333.0,17.3,35069.0,8.9,-2.7,-7.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+566,2018-07-11 12:00:00,2018-07-11 19:00:00,8,6,0,349.0,20.3,33865.0,10.1,-3.8,-7.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+567,2018-07-12 04:00:00,2018-07-12 06:00:00,3,3,0,400.0,16.2,78806.0,8.1,-5.7,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+568,2018-07-16 07:00:00,2018-07-16 10:00:00,4,4,0,350.0,16.4,22652.0,9.9,-6.0,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+569,2018-07-16 15:00:00,2018-07-17 05:00:00,15,12,6,361.0,31.1,95487.0,14.3,-7.0,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+570,2018-07-21 01:00:00,2018-07-21 17:00:00,17,14,0,535.0,7.4,266384.0,9.5,-4.1,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+571,2018-07-24 01:00:00,2018-07-24 18:00:00,18,17,4,587.0,23.3,365792.0,13.0,-4.0,-21.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+573,2018-07-31 19:00:00,2018-07-31 20:00:00,2,2,0,331.0,21.1,42869.0,4.5,-1.6,1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+574,2018-08-01 14:00:00,2018-08-01 15:00:00,2,2,0,415.0,7.0,166001.0,6.8,-1.3,3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+575,2018-08-01 22:00:00,2018-08-02 02:00:00,5,5,0,381.0,24.0,36985.0,6.3,-3.8,2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+576,2018-08-07 12:00:00,2018-08-07 18:00:00,7,6,1,368.0,26.7,60952.0,7.8,-5.5,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+577,2018-08-11 05:00:00,2018-08-11 08:00:00,4,3,2,393.0,27.0,73918.0,11.0,-0.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+578,2018-08-15 00:00:00,2018-08-15 01:00:00,2,2,0,339.0,22.9,20881.0,4.2,-0.4,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+580,2018-08-15 18:00:00,2018-08-16 00:00:00,7,6,0,496.0,9.6,224556.0,9.3,-4.3,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+581,2018-08-20 01:00:00,2018-08-20 11:00:00,11,11,4,635.0,8.0,441913.0,12.1,-2.6,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+582,2018-08-20 23:00:00,2018-08-21 00:00:00,2,2,0,662.0,2.4,261616.0,2.8,-0.5,-17.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+583,2018-08-25 13:00:00,2018-08-26 21:00:00,33,33,13,505.0,23.2,305987.0,18.2,-16.8,-176.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+584,2018-08-27 17:00:00,2018-08-27 19:00:00,3,3,0,619.0,3.9,258593.0,5.2,-4.0,-61.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+585,2018-09-04 00:00:00,2018-09-04 06:00:00,7,5,0,359.0,25.1,45090.0,7.2,-5.9,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+586,2018-09-06 23:00:00,2018-09-07 09:00:00,11,9,2,482.0,24.4,260943.0,10.5,-1.1,-19.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+587,2018-09-10 13:00:00,2018-09-11 10:00:00,22,22,3,570.0,20.7,347249.0,14.2,-7.9,-73.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+589,2018-09-17 02:00:00,2018-09-17 03:00:00,2,2,1,416.0,21.9,67592.0,10.8,-2.2,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+590,2018-09-17 08:00:00,2018-09-17 17:00:00,10,10,1,561.0,8.4,276870.0,9.8,-1.2,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+591,2018-09-21 19:00:00,2018-09-22 02:00:00,8,7,0,391.0,24.6,104710.0,9.2,-7.1,-53.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+592,2018-09-22 11:00:00,2018-09-22 12:00:00,2,2,0,471.0,4.4,125699.0,10.1,-8.1,-41.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+593,2018-09-22 17:00:00,2018-09-22 21:00:00,5,5,0,559.0,6.1,277510.0,5.9,-2.0,-41.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+597,2018-09-24 23:00:00,2018-09-25 14:00:00,16,15,2,438.0,21.9,74677.0,6.2,-3.9,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+598,2018-09-29 01:00:00,2018-09-29 03:00:00,3,2,0,383.0,16.7,60152.0,7.2,-1.3,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+599,2018-10-01 13:00:00,2018-10-01 14:00:00,2,2,0,395.0,15.1,90791.0,6.3,-4.7,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+600,2018-10-03 18:00:00,2018-10-03 19:00:00,2,2,0,399.0,19.7,66519.0,4.8,0.3,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+601,2018-10-05 04:00:00,2018-10-05 06:00:00,3,3,0,390.0,19.4,31339.0,3.6,-0.0,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+602,2018-10-05 13:00:00,2018-10-05 14:00:00,2,2,0,394.0,17.5,26625.0,1.4,0.1,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+603,2018-10-07 08:00:00,2018-10-07 21:00:00,14,14,9,565.0,46.3,334407.0,16.6,-8.3,-54.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+607,2018-10-13 07:00:00,2018-10-13 08:00:00,2,2,0,383.0,17.5,48385.0,5.9,1.2,-41.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+608,2018-10-13 13:00:00,2018-10-13 23:00:00,11,11,1,467.0,21.5,157895.0,11.3,-5.8,-41.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+609,2018-10-14 12:00:00,2018-10-14 17:00:00,6,4,0,590.0,4.4,223983.0,6.8,2.0,-20.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+612,2018-10-21 05:00:00,2018-10-21 20:00:00,16,11,3,378.0,32.1,206158.0,8.5,-4.9,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+613,2018-11-04 05:00:00,2018-11-04 10:00:00,6,6,0,343.0,26.0,39166.0,4.7,1.2,-57.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+614,2018-11-04 17:00:00,2018-11-05 20:00:00,28,28,6,611.0,22.5,378570.0,11.2,-7.1,-57.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+615,2018-11-08 10:00:00,2018-11-08 11:00:00,2,2,0,468.0,3.9,178702.0,5.4,-2.8,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+616,2018-11-09 17:00:00,2018-11-11 05:00:00,37,31,2,618.0,14.7,363706.0,12.8,-6.8,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+617,2018-11-11 18:00:00,2018-11-12 07:00:00,14,14,0,637.0,4.7,227191.0,5.9,-3.3,-31.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+618,2018-11-12 16:00:00,2018-11-13 00:00:00,9,9,0,634.0,2.6,170496.0,4.7,-0.8,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+619,2018-11-19 00:00:00,2018-11-19 01:00:00,2,2,0,336.0,21.6,63067.0,5.3,-1.7,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+621,2018-11-19 23:00:00,2018-11-20 04:00:00,6,6,2,359.0,26.5,88350.0,10.0,-6.4,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+622,2018-12-01 05:00:00,2018-12-01 18:00:00,14,14,0,380.0,27.7,75133.0,9.5,-4.7,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+623,2018-12-07 01:00:00,2018-12-07 13:00:00,13,10,2,456.0,17.4,244937.0,9.6,-4.5,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+625,2018-12-09 03:00:00,2018-12-09 04:00:00,2,2,0,574.0,5.0,248416.0,7.5,3.2,-16.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+626,2018-12-09 10:00:00,2018-12-09 13:00:00,4,4,1,607.0,6.1,250799.0,10.1,2.3,-19.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+628,2018-12-17 02:00:00,2018-12-17 11:00:00,10,10,0,388.0,24.9,98143.0,10.6,-0.4,-20.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+629,2018-12-19 11:00:00,2018-12-19 13:00:00,3,3,0,496.0,2.7,77050.0,8.5,2.0,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+630,2018-12-20 02:00:00,2018-12-20 09:00:00,8,5,1,638.0,5.1,342349.0,6.2,-1.6,-18.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+631,2018-12-27 17:00:00,2018-12-28 17:00:00,25,23,7,586.0,46.9,347384.0,12.1,-7.5,-26.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+632,2019-01-04 07:00:00,2019-01-05 09:00:00,27,26,9,484.0,36.2,315830.0,11.4,-7.1,-24.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+633,2019-01-13 18:00:00,2019-01-14 03:00:00,10,10,0,372.0,24.2,107859.0,10.2,-1.8,-7.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+634,2019-01-14 20:00:00,2019-01-14 22:00:00,3,3,0,375.0,13.9,69450.0,5.1,-1.1,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+635,2019-01-16 19:00:00,2019-01-16 22:00:00,4,4,0,404.0,7.9,81955.0,7.7,-6.8,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+637,2019-01-21 17:00:00,2019-01-22 03:00:00,11,11,0,318.0,15.8,22989.0,2.9,-1.0,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+638,2019-01-23 08:00:00,2019-01-23 10:00:00,3,3,1,365.0,16.9,59372.0,7.5,-6.7,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+639,2019-01-23 16:00:00,2019-01-23 19:00:00,4,4,0,446.0,17.8,183185.0,8.2,-0.8,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+640,2019-01-23 23:00:00,2019-01-24 06:00:00,8,6,0,571.0,10.7,253294.0,8.7,-2.8,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+641,2019-01-24 10:00:00,2019-01-24 14:00:00,5,5,0,623.0,5.1,276254.0,7.3,0.7,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+642,2019-01-24 18:00:00,2019-01-25 00:00:00,7,7,0,613.0,6.0,321828.0,9.3,-1.6,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+643,2019-01-30 17:00:00,2019-02-01 10:00:00,42,41,17,627.0,36.9,458241.0,15.7,-12.0,-35.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+646,2019-02-13 11:00:00,2019-02-13 12:00:00,2,2,0,454.0,6.4,132174.0,9.1,-6.6,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+647,2019-02-17 23:00:00,2019-02-18 08:00:00,10,10,0,357.0,14.5,56118.0,6.1,-4.7,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+648,2019-02-20 15:00:00,2019-02-21 08:00:00,18,16,1,422.0,28.9,126994.0,11.2,-4.3,-17.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+649,2019-02-27 07:00:00,2019-03-02 00:00:00,66,59,7,595.0,40.3,256114.0,11.6,-5.7,-41.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+650,2019-03-06 11:00:00,2019-03-06 12:00:00,2,2,0,493.0,5.7,191208.0,6.5,-2.8,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+652,2019-03-15 02:00:00,2019-03-15 04:00:00,3,3,0,352.0,15.1,44692.0,7.4,-4.8,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+653,2019-03-19 06:00:00,2019-03-19 11:00:00,6,6,0,355.0,21.9,30335.0,6.1,-2.2,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+654,2019-03-24 22:00:00,2019-03-25 01:00:00,4,4,3,312.0,34.1,42511.0,7.1,1.6,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+656,2019-03-26 23:00:00,2019-03-27 07:00:00,9,7,1,362.0,19.0,51734.0,6.0,-3.3,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+657,2019-03-28 04:00:00,2019-03-28 16:00:00,13,12,0,485.0,15.6,238190.0,13.7,-3.4,-14.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+658,2019-04-04 14:00:00,2019-04-04 18:00:00,5,5,0,498.0,7.0,298062.0,7.8,-3.9,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+659,2019-04-05 02:00:00,2019-04-05 03:00:00,2,2,0,491.0,4.3,209616.0,6.0,-3.2,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+661,2019-04-08 08:00:00,2019-04-08 10:00:00,3,3,0,443.0,10.1,178616.0,6.2,-0.9,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+663,2019-04-10 01:00:00,2019-04-10 02:00:00,2,2,0,458.0,8.8,165413.0,6.3,-5.3,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+664,2019-04-15 05:00:00,2019-04-15 14:00:00,10,6,0,358.0,16.3,61591.0,7.7,-2.1,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+665,2019-04-23 18:00:00,2019-04-23 21:00:00,4,4,0,378.0,17.9,53367.0,10.4,-6.4,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+667,2019-05-01 21:00:00,2019-05-02 17:00:00,21,19,0,569.0,6.6,266562.0,8.5,-4.3,-34.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+668,2019-05-02 22:00:00,2019-05-02 23:00:00,2,2,0,483.0,3.3,139508.0,5.5,-1.5,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+670,2019-05-04 12:00:00,2019-05-04 17:00:00,6,6,0,505.0,4.7,164202.0,4.6,-4.2,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+671,2019-05-09 05:00:00,2019-05-09 08:00:00,4,2,0,330.0,20.1,23573.0,5.6,-4.4,-11.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+672,2019-05-10 18:00:00,2019-05-11 15:00:00,22,17,3,380.0,21.7,68584.0,11.9,-9.9,-54.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+674,2019-05-13 17:00:00,2019-05-14 12:00:00,20,20,9,556.0,15.7,473214.0,14.3,-12.7,-68.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+675,2019-05-16 03:00:00,2019-05-16 07:00:00,5,5,0,448.0,4.6,190201.0,5.9,-2.3,-14.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+676,2019-05-20 07:00:00,2019-05-20 08:00:00,2,2,0,390.0,8.0,173739.0,7.8,2.3,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+677,2019-05-24 23:00:00,2019-05-25 02:00:00,4,2,0,346.0,16.6,32559.0,2.4,-0.7,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+678,2019-05-26 23:00:00,2019-05-27 18:00:00,20,18,0,372.0,20.0,57143.0,11.8,-6.7,-21.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+680,2019-05-29 00:00:00,2019-05-31 02:00:00,51,49,1,562.0,12.1,226820.0,8.2,-5.4,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+681,2019-06-04 15:00:00,2019-06-04 17:00:00,3,3,0,336.0,10.4,19756.0,7.1,-6.9,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+682,2019-06-08 10:00:00,2019-06-09 06:00:00,21,20,9,463.0,43.4,237873.0,17.2,-15.2,-21.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+683,2019-06-12 04:00:00,2019-06-12 10:00:00,7,7,0,317.0,23.7,26278.0,5.3,-2.0,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+684,2019-06-13 06:00:00,2019-06-13 09:00:00,4,4,0,447.0,7.8,132481.0,5.5,-1.0,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+685,2019-06-13 17:00:00,2019-06-14 16:00:00,24,22,0,477.0,7.6,165152.0,7.8,-5.2,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+686,2019-06-19 05:00:00,2019-06-19 09:00:00,5,5,0,327.0,17.6,34648.0,4.7,-2.0,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+687,2019-06-21 02:00:00,2019-06-21 04:00:00,3,3,0,364.0,19.8,40526.0,7.7,-0.8,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+688,2019-06-24 00:00:00,2019-06-24 01:00:00,2,2,0,334.0,15.1,13388.0,4.5,-1.7,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+690,2019-07-01 05:00:00,2019-07-01 07:00:00,3,3,0,355.0,17.0,48091.0,9.1,-5.4,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+692,2019-07-04 19:00:00,2019-07-04 22:00:00,4,4,0,349.0,19.0,30649.0,6.9,-1.1,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+693,2019-07-08 20:00:00,2019-07-09 07:00:00,12,12,6,402.0,58.1,322077.0,18.0,-5.5,-31.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+694,2019-07-09 15:00:00,2019-07-11 11:00:00,45,45,4,646.0,9.3,396834.0,11.6,-5.6,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+695,2019-07-15 08:00:00,2019-07-15 09:00:00,2,2,0,460.0,5.7,90399.0,8.8,-3.0,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+696,2019-07-21 17:00:00,2019-07-22 09:00:00,17,17,7,365.0,41.2,84175.0,9.3,-4.8,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+699,2019-07-27 11:00:00,2019-07-27 17:00:00,7,5,0,320.0,17.1,23501.0,5.2,-2.1,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+700,2019-07-28 15:00:00,2019-07-28 16:00:00,2,2,0,347.0,17.4,28621.0,3.5,0.4,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+701,2019-07-30 14:00:00,2019-07-30 15:00:00,2,2,0,363.0,16.8,26325.0,6.5,-3.1,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+702,2019-07-30 19:00:00,2019-07-31 06:00:00,12,10,0,464.0,17.5,237264.0,10.7,-2.2,-7.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+703,2019-07-31 12:00:00,2019-08-01 01:00:00,14,13,1,528.0,7.3,272288.0,9.6,-1.4,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+705,2019-08-05 00:00:00,2019-08-06 06:00:00,31,31,13,722.0,23.6,527626.0,17.1,-7.9,-53.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+706,2019-08-09 21:00:00,2019-08-09 22:00:00,2,2,0,627.0,4.2,267088.0,5.7,-1.8,-23.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+707,2019-08-20 05:00:00,2019-08-20 09:00:00,5,4,0,388.0,10.9,63613.0,9.7,3.7,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+708,2019-08-26 18:00:00,2019-08-27 06:00:00,13,11,5,455.0,48.5,197004.0,9.6,-3.5,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+709,2019-08-30 13:00:00,2019-08-31 19:00:00,31,26,6,721.0,19.1,358674.0,10.5,-6.0,-57.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+710,2019-09-01 01:00:00,2019-09-01 10:00:00,10,8,0,752.0,3.6,316471.0,6.3,-5.1,-59.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+711,2019-09-01 14:00:00,2019-09-01 15:00:00,2,2,0,648.0,4.6,286920.0,7.5,-2.4,-59.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+712,2019-09-01 21:00:00,2019-09-01 22:00:00,2,2,0,688.0,3.6,274521.0,6.2,0.2,-55.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+714,2019-09-17 03:00:00,2019-09-17 05:00:00,3,3,0,407.0,15.3,44292.0,3.1,0.0,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+716,2019-09-21 04:00:00,2019-09-21 06:00:00,3,3,0,318.0,20.0,22378.0,4.6,-3.8,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+717,2019-09-24 03:00:00,2019-09-24 04:00:00,2,2,0,319.0,10.2,25793.0,6.0,-5.6,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+718,2019-09-24 13:00:00,2019-09-24 23:00:00,11,9,6,499.0,23.9,289846.0,14.7,-4.0,-14.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+719,2019-09-27 07:00:00,2019-09-28 11:00:00,29,28,10,695.0,35.0,376940.0,13.0,-5.7,-56.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+720,2019-09-28 16:00:00,2019-09-28 18:00:00,3,3,0,662.0,2.5,186786.0,3.3,-0.8,-33.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+723,2019-10-04 04:00:00,2019-10-04 13:00:00,10,9,4,394.0,28.5,59667.0,8.4,-1.9,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+725,2019-10-09 13:00:00,2019-10-09 14:00:00,2,2,0,404.0,9.6,25060.0,9.0,4.1,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+726,2019-10-09 19:00:00,2019-10-10 07:00:00,13,12,0,489.0,17.3,239363.0,11.4,-5.4,-33.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+727,2019-10-15 21:00:00,2019-10-16 01:00:00,5,5,0,365.0,27.4,72108.0,7.2,2.5,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+730,2019-10-24 06:00:00,2019-10-28 07:00:00,98,96,7,650.0,32.4,351754.0,11.7,-7.1,-52.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+731,2019-10-30 00:00:00,2019-10-31 04:00:00,29,29,8,427.0,40.2,122045.0,14.6,-3.8,-25.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+732,2019-11-04 07:00:00,2019-11-04 13:00:00,7,7,2,345.0,33.2,61493.0,6.9,-2.4,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+733,2019-11-11 09:00:00,2019-11-12 13:00:00,29,29,1,374.0,21.8,78171.0,12.2,-8.1,-29.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+734,2019-11-16 16:00:00,2019-11-16 17:00:00,2,2,0,378.0,20.4,35555.0,4.7,0.6,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+735,2019-11-16 22:00:00,2019-11-16 23:00:00,2,2,0,410.0,7.6,143017.0,7.5,-4.0,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+736,2019-11-20 19:00:00,2019-11-20 21:00:00,3,3,0,338.0,21.4,23252.0,3.3,-2.6,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+737,2019-11-21 09:00:00,2019-11-21 11:00:00,3,3,0,483.0,9.6,183348.0,5.1,-2.9,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+738,2019-11-21 17:00:00,2019-11-22 04:00:00,12,12,3,597.0,7.9,368565.0,11.4,-2.7,-25.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+739,2019-11-22 09:00:00,2019-11-22 22:00:00,14,14,0,587.0,3.7,185219.0,5.8,-2.3,-34.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+740,2019-11-23 23:00:00,2019-11-24 03:00:00,5,3,0,527.0,3.8,79816.0,6.2,-2.0,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+742,2019-12-04 00:00:00,2019-12-04 04:00:00,5,3,1,319.0,21.0,27472.0,5.1,-4.4,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+743,2019-12-04 08:00:00,2019-12-04 09:00:00,2,2,0,312.0,21.2,30002.0,3.9,-0.1,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+744,2019-12-10 05:00:00,2019-12-10 07:00:00,3,2,0,399.0,8.5,154510.0,8.0,1.0,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+745,2019-12-10 23:00:00,2019-12-11 00:00:00,2,2,0,439.0,9.8,137180.0,5.2,-2.6,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+746,2019-12-14 22:00:00,2019-12-15 01:00:00,4,3,0,397.0,6.9,87705.0,7.9,-1.8,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+747,2019-12-18 01:00:00,2019-12-18 03:00:00,3,3,2,392.0,28.4,68270.0,8.3,-2.1,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+748,2019-12-18 07:00:00,2019-12-19 16:00:00,34,34,0,540.0,12.5,323501.0,9.5,-4.8,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+749,2019-12-25 17:00:00,2019-12-26 06:00:00,14,11,2,359.0,27.2,65844.0,8.3,0.1,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+751,2019-12-30 21:00:00,2019-12-30 23:00:00,3,3,0,307.0,22.5,21337.0,7.8,2.6,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+752,2019-12-31 03:00:00,2019-12-31 08:00:00,6,6,0,317.0,24.8,29761.0,3.7,-1.8,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+754,2020-01-03 05:00:00,2020-01-03 08:00:00,4,4,0,353.0,18.9,40315.0,9.2,-6.8,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+755,2020-01-04 23:00:00,2020-01-06 04:00:00,30,28,1,534.0,19.1,239635.0,10.3,-3.4,-23.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+756,2020-01-09 04:00:00,2020-01-09 08:00:00,5,4,0,428.0,5.9,103615.0,10.0,-5.6,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+757,2020-01-09 19:00:00,2020-01-10 07:00:00,13,12,0,547.0,4.9,193162.0,5.8,-2.7,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+759,2020-01-15 20:00:00,2020-01-15 22:00:00,3,3,0,318.0,25.1,28728.0,5.5,-3.4,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+760,2020-01-16 03:00:00,2020-01-16 05:00:00,3,3,0,335.0,23.1,36144.0,5.6,-0.9,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+761,2020-01-21 10:00:00,2020-01-21 15:00:00,6,6,0,327.0,24.0,41224.0,8.9,-6.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+762,2020-01-22 08:00:00,2020-01-22 09:00:00,2,2,0,347.0,6.3,66011.0,8.2,-3.8,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+764,2020-01-29 04:00:00,2020-01-29 06:00:00,3,3,0,426.0,6.8,191184.0,4.5,-1.8,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+768,2020-02-06 04:00:00,2020-02-07 13:00:00,34,31,3,639.0,18.3,311770.0,9.5,-8.3,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+771,2020-02-18 06:00:00,2020-02-19 06:00:00,25,22,1,438.0,17.0,213572.0,12.2,-8.4,-58.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+772,2020-02-20 19:00:00,2020-02-21 00:00:00,6,3,2,408.0,17.5,58932.0,7.6,-5.7,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+773,2020-02-21 04:00:00,2020-02-21 05:00:00,2,2,0,413.0,7.5,67614.0,6.5,-5.7,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+774,2020-02-21 15:00:00,2020-02-21 16:00:00,2,2,0,487.0,6.2,182720.0,6.1,-3.2,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+775,2020-02-29 00:00:00,2020-02-29 03:00:00,4,4,0,479.0,8.1,222258.0,6.2,-0.3,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+776,2020-02-29 15:00:00,2020-02-29 21:00:00,7,6,0,556.0,6.1,187197.0,8.2,-2.8,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+781,2020-03-12 02:00:00,2020-03-12 05:00:00,4,4,0,323.0,17.3,23904.0,3.3,-2.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+782,2020-03-16 07:00:00,2020-03-16 09:00:00,3,3,0,336.0,15.9,22325.0,4.0,-0.8,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+783,2020-03-16 19:00:00,2020-03-16 23:00:00,5,5,0,350.0,20.5,37377.0,4.1,-1.6,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+784,2020-03-19 06:00:00,2020-03-19 09:00:00,4,2,0,506.0,7.3,157766.0,6.3,-2.9,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+785,2020-03-30 18:00:00,2020-03-31 15:00:00,22,19,0,531.0,7.0,236591.0,7.0,-5.5,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+786,2020-04-07 21:00:00,2020-04-08 20:00:00,24,22,0,484.0,20.4,202515.0,10.9,-5.8,-30.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+788,2020-04-14 05:00:00,2020-04-14 06:00:00,2,2,0,417.0,14.4,83489.0,7.1,-0.7,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+789,2020-04-20 03:00:00,2020-04-21 20:00:00,42,41,9,403.0,34.5,268245.0,15.9,-14.4,-68.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+792,2020-05-01 10:00:00,2020-05-01 12:00:00,3,3,0,312.0,19.8,32955.0,7.2,-4.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+793,2020-05-03 19:00:00,2020-05-03 22:00:00,4,4,0,317.0,25.7,33059.0,8.5,-2.4,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+795,2020-05-10 16:00:00,2020-05-10 20:00:00,5,5,0,326.0,21.4,38363.0,4.6,-0.5,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+797,2020-05-19 01:00:00,2020-05-19 10:00:00,10,9,0,360.0,10.9,88205.0,8.2,-4.4,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+798,2020-05-19 14:00:00,2020-05-19 16:00:00,3,3,0,384.0,8.3,97119.0,4.0,0.9,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+799,2020-05-19 21:00:00,2020-05-20 00:00:00,4,4,0,383.0,5.5,98707.0,4.3,-1.6,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+801,2020-05-30 00:00:00,2020-05-30 22:00:00,23,23,3,410.0,27.4,163191.0,13.9,-11.3,-26.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+802,2020-06-01 23:00:00,2020-06-02 06:00:00,8,8,0,365.0,9.7,51678.0,7.5,-6.6,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+803,2020-06-07 14:00:00,2020-06-08 18:00:00,29,29,2,477.0,33.7,164013.0,8.9,-6.7,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+806,2020-06-09 20:00:00,2020-06-11 00:00:00,29,29,0,482.0,4.3,190127.0,6.3,-4.5,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+807,2020-06-11 17:00:00,2020-06-11 19:00:00,3,3,0,399.0,2.1,128634.0,3.4,0.4,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+809,2020-06-26 20:00:00,2020-06-26 21:00:00,2,2,0,335.0,8.8,26714.0,8.5,-6.9,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+810,2020-06-27 06:00:00,2020-06-27 23:00:00,18,17,1,422.0,28.7,126603.0,9.0,-3.0,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+811,2020-07-04 13:00:00,2020-07-05 15:00:00,27,22,1,514.0,22.3,288188.0,9.6,-4.5,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+812,2020-07-06 02:00:00,2020-07-07 05:00:00,28,28,0,516.0,3.5,155424.0,5.6,-1.8,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+813,2020-07-12 22:00:00,2020-07-13 09:00:00,12,12,3,314.0,38.8,37934.0,9.0,-3.1,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+814,2020-07-13 22:00:00,2020-07-14 06:00:00,9,9,0,389.0,14.4,66949.0,9.0,-8.5,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+815,2020-07-15 16:00:00,2020-07-15 20:00:00,5,4,0,395.0,3.6,144000.0,4.9,-1.4,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+817,2020-07-24 00:00:00,2020-07-25 02:00:00,27,27,1,375.0,22.0,70112.0,10.5,-8.1,-50.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+818,2020-07-25 07:00:00,2020-07-25 11:00:00,5,5,0,368.0,9.2,59957.0,9.3,-0.5,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+821,2020-08-02 08:00:00,2020-08-05 07:00:00,72,71,2,701.0,18.2,316782.0,10.9,-7.8,-30.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+822,2020-08-06 03:00:00,2020-08-06 20:00:00,18,18,0,495.0,2.9,255090.0,4.6,-2.4,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+824,2020-08-22 08:00:00,2020-08-22 09:00:00,2,2,0,354.0,20.8,28229.0,4.7,-1.4,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+827,2020-08-28 16:00:00,2020-08-28 22:00:00,7,6,1,483.0,11.4,275886.0,9.5,-2.6,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+828,2020-08-29 20:00:00,2020-08-30 07:00:00,12,10,0,491.0,5.6,194489.0,6.0,-5.3,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+829,2020-08-31 08:00:00,2020-09-01 21:00:00,38,38,0,636.0,5.6,253409.0,7.0,-4.9,-35.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+830,2020-09-13 17:00:00,2020-09-14 04:00:00,12,11,2,336.0,26.4,42001.0,9.2,-6.7,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+831,2020-09-14 13:00:00,2020-09-14 14:00:00,2,2,0,429.0,6.1,125877.0,8.3,3.0,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+832,2020-09-18 13:00:00,2020-09-18 18:00:00,6,6,0,317.0,24.3,40365.0,6.0,-1.1,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+834,2020-09-24 05:00:00,2020-09-24 10:00:00,6,5,1,525.0,11.3,279116.0,8.5,-8.3,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+835,2020-09-26 08:00:00,2020-09-26 20:00:00,13,12,0,599.0,6.3,321581.0,8.6,-3.2,-45.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+836,2020-09-27 19:00:00,2020-09-28 10:00:00,16,16,1,657.0,7.3,339351.0,8.1,-5.3,-60.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+837,2020-09-28 14:00:00,2020-09-28 17:00:00,4,2,0,624.0,3.4,173606.0,6.1,-3.7,-54.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+838,2020-09-28 21:00:00,2020-09-29 16:00:00,20,20,0,669.0,4.1,296180.0,6.7,-2.9,-54.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+839,2020-09-30 03:00:00,2020-09-30 18:00:00,16,14,0,659.0,2.9,194995.0,4.4,-2.2,-42.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+840,2020-10-05 18:00:00,2020-10-06 11:00:00,18,17,0,364.0,15.1,24815.0,10.6,-8.6,-41.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+841,2020-10-06 19:00:00,2020-10-07 00:00:00,6,6,0,334.0,29.3,23858.0,6.6,1.4,-15.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+842,2020-10-07 09:00:00,2020-10-07 14:00:00,6,4,2,361.0,27.0,70226.0,9.5,-1.5,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+845,2020-10-21 06:00:00,2020-10-21 10:00:00,5,4,0,384.0,17.8,53405.0,10.2,-5.5,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+846,2020-10-23 13:00:00,2020-10-24 05:00:00,17,17,8,551.0,24.3,360929.0,13.3,-4.8,-41.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+847,2020-10-25 03:00:00,2020-10-25 14:00:00,12,9,0,584.0,3.9,237881.0,6.6,-4.1,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+848,2020-10-26 00:00:00,2020-10-26 03:00:00,4,4,0,560.0,4.4,261703.0,7.8,-2.6,-35.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+849,2020-10-26 14:00:00,2020-10-26 15:00:00,2,2,0,606.0,3.0,232732.0,3.6,-2.1,-31.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+850,2020-10-31 15:00:00,2020-10-31 18:00:00,4,4,0,374.0,14.6,33932.0,5.3,-0.6,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+851,2020-11-01 18:00:00,2020-11-02 06:00:00,13,11,0,377.0,6.1,33312.0,8.6,-2.9,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+852,2020-11-05 13:00:00,2020-11-06 09:00:00,21,17,0,502.0,26.9,203853.0,9.5,-1.7,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+854,2020-11-11 18:00:00,2020-11-12 02:00:00,9,8,0,347.0,23.3,41388.0,9.0,-2.7,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+855,2020-11-12 10:00:00,2020-11-12 11:00:00,2,2,0,391.0,8.0,177987.0,5.0,3.4,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+857,2020-11-19 21:00:00,2020-11-19 23:00:00,3,3,0,339.0,17.8,47898.0,6.8,-4.2,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+858,2020-11-21 17:00:00,2020-11-23 07:00:00,39,39,1,635.0,11.3,388007.0,10.6,-5.7,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+859,2020-11-30 13:00:00,2020-11-30 19:00:00,7,6,0,492.0,1.9,296674.0,3.9,-1.3,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+861,2020-12-01 15:00:00,2020-12-02 02:00:00,12,9,0,440.0,1.2,250257.0,4.4,-2.5,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+862,2020-12-10 02:00:00,2020-12-10 11:00:00,10,10,5,566.0,12.2,388704.0,12.2,0.2,-15.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+863,2020-12-16 07:00:00,2020-12-16 11:00:00,5,5,0,285.0,16.7,12784.0,3.5,-0.6,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+866,2020-12-19 00:00:00,2020-12-19 14:00:00,15,15,1,335.0,31.8,74895.0,9.0,-3.4,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+869,2020-12-21 15:00:00,2020-12-22 03:00:00,13,10,5,551.0,48.3,354187.0,12.9,-6.8,-28.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+870,2020-12-23 03:00:00,2020-12-23 05:00:00,3,2,0,585.0,4.9,226611.0,6.3,-0.3,-17.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+871,2020-12-28 00:00:00,2020-12-28 11:00:00,12,12,0,553.0,5.2,325774.0,6.6,-2.9,-19.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+872,2021-01-05 11:00:00,2021-01-05 21:00:00,11,10,6,453.0,53.5,295044.0,16.2,-1.7,-24.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+873,2021-01-06 01:00:00,2021-01-06 15:00:00,15,15,3,610.0,13.7,568395.0,14.8,-3.4,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+874,2021-01-11 10:00:00,2021-01-11 22:00:00,13,12,9,459.0,60.4,357670.0,14.6,-9.2,-44.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+876,2021-01-25 08:00:00,2021-01-26 07:00:00,24,21,4,624.0,6.7,378366.0,10.3,-7.2,-41.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+877,2021-01-26 19:00:00,2021-01-26 21:00:00,3,2,0,540.0,3.3,183405.0,3.9,-2.7,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+878,2021-01-27 01:00:00,2021-01-27 13:00:00,13,12,0,557.0,2.9,223871.0,5.2,-2.8,-24.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+879,2021-02-01 20:00:00,2021-02-02 11:00:00,16,16,6,538.0,48.7,305327.0,16.8,-7.4,-17.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+880,2021-02-02 15:00:00,2021-02-02 16:00:00,2,2,0,538.0,5.4,229467.0,8.8,1.0,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+882,2021-02-03 18:00:00,2021-02-03 19:00:00,2,2,0,498.0,5.8,229584.0,8.8,-5.5,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+883,2021-02-06 16:00:00,2021-02-06 19:00:00,4,4,1,425.0,17.4,95877.0,10.8,-4.5,-32.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+884,2021-02-07 00:00:00,2021-02-07 08:00:00,9,6,2,529.0,13.7,325172.0,9.6,-5.3,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+885,2021-02-13 01:00:00,2021-02-13 08:00:00,8,8,3,524.0,23.4,355478.0,10.9,-5.3,-19.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+886,2021-02-15 17:00:00,2021-02-15 18:00:00,2,2,0,341.0,13.8,59684.0,4.6,-2.8,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+887,2021-02-16 03:00:00,2021-02-16 04:00:00,2,2,0,354.0,16.7,53270.0,7.5,-5.3,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+888,2021-02-16 10:00:00,2021-02-16 16:00:00,7,7,0,393.0,17.2,126915.0,10.6,-1.2,-19.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+889,2021-02-19 12:00:00,2021-02-20 07:00:00,20,16,3,509.0,21.3,298481.0,12.0,-8.2,-36.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+890,2021-02-20 11:00:00,2021-02-20 14:00:00,4,4,1,568.0,7.6,306324.0,9.4,-2.3,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+891,2021-02-26 15:00:00,2021-02-26 20:00:00,6,4,2,459.0,17.3,101123.0,5.2,-0.6,1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+892,2021-02-28 22:00:00,2021-03-01 11:00:00,14,11,8,500.0,33.3,312571.0,13.3,-11.0,-58.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+893,2021-03-02 07:00:00,2021-03-03 01:00:00,19,15,5,655.0,20.0,388248.0,10.6,-3.9,-39.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+894,2021-03-05 23:00:00,2021-03-06 06:00:00,8,7,4,514.0,33.2,201893.0,10.1,-2.8,-10.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+895,2021-03-12 19:00:00,2021-03-13 14:00:00,20,20,2,421.0,27.2,177999.0,12.5,-6.9,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+896,2021-03-18 06:00:00,2021-03-18 07:00:00,2,2,0,339.0,15.5,26422.0,2.2,-0.9,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+897,2021-03-19 22:00:00,2021-03-20 09:00:00,12,12,11,480.0,47.7,546170.0,17.5,-2.5,-44.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+898,2021-03-20 16:00:00,2021-03-20 21:00:00,6,3,1,653.0,3.1,213094.0,5.4,-3.0,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+899,2021-03-21 13:00:00,2021-03-22 07:00:00,19,18,0,670.0,5.4,282999.0,6.9,-4.6,-33.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+901,2021-03-27 21:00:00,2021-03-27 22:00:00,2,2,0,414.0,17.8,24001.0,7.0,-4.0,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+902,2021-04-05 03:00:00,2021-04-05 10:00:00,8,8,0,312.0,23.9,24830.0,6.4,0.8,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+905,2021-04-16 00:00:00,2021-04-16 01:00:00,2,2,1,382.0,19.3,48496.0,4.1,-1.0,-48.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+906,2021-04-16 16:00:00,2021-04-18 09:00:00,42,38,1,668.0,8.3,296687.0,12.2,-10.7,-54.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+907,2021-04-19 00:00:00,2021-04-19 04:00:00,5,5,0,594.0,5.7,240055.0,6.2,-2.7,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+908,2021-04-19 21:00:00,2021-04-20 03:00:00,7,7,0,654.0,3.9,221686.0,5.4,-2.1,-29.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+909,2021-04-23 20:00:00,2021-04-24 01:00:00,6,3,1,454.0,15.6,204307.0,9.8,-7.7,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+915,2021-04-30 19:00:00,2021-04-30 20:00:00,2,2,0,342.0,17.1,38895.0,7.4,2.3,1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+916,2021-05-01 00:00:00,2021-05-01 01:00:00,2,2,0,327.0,18.3,21843.0,7.7,1.8,1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+918,2021-05-02 14:00:00,2021-05-03 11:00:00,22,14,1,411.0,23.1,197008.0,11.3,-0.5,-4.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+919,2021-05-10 02:00:00,2021-05-10 06:00:00,5,4,1,364.0,21.2,76793.0,11.3,3.7,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+920,2021-05-10 14:00:00,2021-05-10 15:00:00,2,2,0,355.0,7.2,171743.0,5.2,-3.2,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+921,2021-05-12 07:00:00,2021-05-13 05:00:00,23,23,11,511.0,28.0,289181.0,20.6,-18.3,-61.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+922,2021-05-15 08:00:00,2021-05-15 11:00:00,4,4,0,449.0,7.0,154628.0,5.5,0.9,-16.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+924,2021-05-20 09:00:00,2021-05-20 20:00:00,12,12,5,544.0,27.4,449159.0,13.9,-10.0,-34.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+925,2021-05-21 02:00:00,2021-05-21 11:00:00,10,9,0,575.0,2.9,165465.0,3.7,-1.2,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+926,2021-05-26 13:00:00,2021-05-27 07:00:00,19,17,11,404.0,36.6,112533.0,15.2,-7.2,-28.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+929,2021-06-02 14:00:00,2021-06-03 12:00:00,23,23,5,327.0,34.0,43981.0,10.5,-2.9,-8.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+930,2021-06-03 19:00:00,2021-06-03 20:00:00,2,2,0,303.0,16.9,25692.0,5.2,-1.8,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+931,2021-06-07 05:00:00,2021-06-07 10:00:00,6,6,3,363.0,27.3,47624.0,9.8,-1.9,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+932,2021-06-07 18:00:00,2021-06-08 01:00:00,8,6,1,496.0,5.4,430502.0,10.3,-4.1,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+933,2021-06-11 02:00:00,2021-06-11 12:00:00,11,11,0,361.0,8.3,18146.0,8.1,-7.4,-37.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+935,2021-06-12 09:00:00,2021-06-12 12:00:00,4,4,0,359.0,21.5,43894.0,7.7,-0.3,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+937,2021-06-14 23:00:00,2021-06-15 02:00:00,4,4,0,341.0,23.0,25735.0,4.8,-0.3,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+938,2021-06-15 08:00:00,2021-06-17 04:00:00,45,45,8,614.0,42.2,374911.0,14.7,-4.1,-29.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+939,2021-06-30 04:00:00,2021-06-30 11:00:00,8,7,0,373.0,19.3,74049.0,9.5,-8.2,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+940,2021-06-30 16:00:00,2021-07-01 20:00:00,29,28,3,515.0,13.3,531324.0,11.5,-6.4,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+942,2021-07-02 21:00:00,2021-07-02 22:00:00,2,2,0,539.0,1.9,196023.0,4.2,-0.5,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+943,2021-07-05 18:00:00,2021-07-05 21:00:00,4,4,0,345.0,8.4,23920.0,7.4,-6.9,-18.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+944,2021-07-06 01:00:00,2021-07-06 02:00:00,2,2,0,333.0,14.6,38748.0,5.2,-1.7,-15.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+945,2021-07-09 22:00:00,2021-07-10 04:00:00,7,7,0,354.0,19.8,45934.0,11.3,-7.3,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+946,2021-07-12 06:00:00,2021-07-12 18:00:00,13,13,0,339.0,26.6,57432.0,7.2,-2.8,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+947,2021-07-14 10:00:00,2021-07-14 18:00:00,9,9,3,374.0,25.4,74097.0,11.5,-10.0,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+948,2021-07-14 22:00:00,2021-07-14 23:00:00,2,2,0,388.0,6.8,200246.0,7.3,-0.8,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+949,2021-07-15 15:00:00,2021-07-15 19:00:00,5,5,0,474.0,7.8,255427.0,6.9,-2.9,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+950,2021-07-19 05:00:00,2021-07-19 07:00:00,3,3,0,383.0,15.3,43938.0,3.7,-0.6,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+953,2021-07-27 18:00:00,2021-07-29 05:00:00,36,30,13,567.0,44.7,370580.0,15.3,-6.0,-15.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+954,2021-08-02 13:00:00,2021-08-03 01:00:00,13,13,4,409.0,29.3,83914.0,12.5,-10.9,-38.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+955,2021-08-06 05:00:00,2021-08-07 16:00:00,36,31,0,450.0,22.4,174691.0,11.9,-8.4,-38.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+956,2021-08-10 01:00:00,2021-08-10 02:00:00,2,2,0,365.0,25.0,38643.0,3.0,0.3,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+957,2021-08-13 07:00:00,2021-08-13 08:00:00,2,2,0,375.0,21.4,33490.0,5.3,-1.3,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+960,2021-08-24 17:00:00,2021-08-25 00:00:00,8,5,0,355.0,22.0,100917.0,9.1,-3.1,-40.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+961,2021-08-27 11:00:00,2021-08-28 08:00:00,22,22,4,407.0,23.6,157322.0,15.8,-14.2,-82.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+962,2021-09-07 15:00:00,2021-09-07 16:00:00,2,2,1,372.0,27.5,49629.0,5.1,-0.1,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+963,2021-09-08 07:00:00,2021-09-08 13:00:00,7,7,1,421.0,22.9,180541.0,9.6,-7.4,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+964,2021-09-10 13:00:00,2021-09-11 22:00:00,34,34,3,362.0,27.9,361655.0,14.6,-5.8,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+965,2021-09-13 05:00:00,2021-09-13 15:00:00,11,11,0,462.0,5.7,237606.0,8.8,-2.0,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+966,2021-09-17 17:00:00,2021-09-18 02:00:00,10,10,8,405.0,35.0,84884.0,14.8,-11.6,-64.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+968,2021-09-21 15:00:00,2021-09-22 00:00:00,10,7,1,338.0,32.1,36621.0,7.5,-6.8,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+970,2021-09-24 06:00:00,2021-09-24 12:00:00,7,6,0,478.0,5.9,187550.0,8.5,-0.9,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+971,2021-09-25 03:00:00,2021-09-25 07:00:00,5,4,0,554.0,3.7,172238.0,4.9,0.1,-7.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+973,2021-09-27 18:00:00,2021-09-28 06:00:00,13,11,1,474.0,21.2,183928.0,13.9,-3.2,-2.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+974,2021-09-30 18:00:00,2021-10-01 02:00:00,9,8,3,562.0,32.2,276539.0,11.7,-5.0,-31.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+975,2021-10-01 06:00:00,2021-10-01 09:00:00,4,4,0,558.0,5.7,208264.0,9.1,-5.0,-31.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+976,2021-10-01 19:00:00,2021-10-02 02:00:00,8,8,0,503.0,2.0,28856.0,12.8,4.4,-29.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+977,2021-10-06 04:00:00,2021-10-06 15:00:00,12,9,2,337.0,28.1,34431.0,10.8,-7.9,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+979,2021-10-10 10:00:00,2021-10-10 14:00:00,5,3,2,304.0,24.6,23197.0,9.2,-7.1,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+980,2021-10-11 04:00:00,2021-10-11 09:00:00,6,6,0,389.0,9.9,154849.0,7.2,-3.9,-58.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+981,2021-10-12 02:00:00,2021-10-12 16:00:00,15,14,14,485.0,31.2,336445.0,15.1,-9.1,-65.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+983,2021-10-18 14:00:00,2021-10-18 20:00:00,7,5,4,374.0,30.4,93868.0,11.0,-4.1,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+984,2021-10-19 15:00:00,2021-10-19 19:00:00,5,5,2,402.0,26.3,47966.0,7.3,-4.7,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+985,2021-10-21 00:00:00,2021-10-21 07:00:00,8,8,0,554.0,5.4,235963.0,7.3,-1.4,-17.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+986,2021-10-30 14:00:00,2021-10-30 22:00:00,9,7,2,364.0,34.6,140451.0,8.6,-7.1,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+987,2021-10-31 11:00:00,2021-10-31 14:00:00,4,4,2,445.0,16.2,138183.0,11.1,-8.4,-36.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+988,2021-11-01 15:00:00,2021-11-02 19:00:00,29,25,5,625.0,27.0,261736.0,13.5,-4.6,-12.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+989,2021-11-03 20:00:00,2021-11-05 07:00:00,36,33,25,762.0,14.8,1312945.0,22.3,-15.0,-105.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+990,2021-11-06 00:00:00,2021-11-06 05:00:00,6,0,5,625.0,18.8,81236.0,8.3,-1.6,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+991,2021-11-15 03:00:00,2021-11-15 07:00:00,5,5,0,317.0,17.6,15847.0,3.4,-2.7,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+992,2021-11-15 14:00:00,2021-11-16 10:00:00,21,19,9,612.0,41.6,419276.0,16.8,-3.6,-14.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+993,2021-11-17 02:00:00,2021-11-17 04:00:00,3,3,0,623.0,5.1,279840.0,6.7,1.2,-10.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+996,2021-11-26 14:00:00,2021-11-26 15:00:00,2,2,0,356.0,13.9,23203.0,4.0,0.6,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+997,2021-11-27 23:00:00,2021-11-28 16:00:00,18,17,6,402.0,24.9,143506.0,15.4,-8.2,-20.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+998,2021-11-28 23:00:00,2021-11-29 03:00:00,5,3,0,378.0,12.7,50099.0,8.9,-7.0,-20.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+999,2021-11-30 15:00:00,2021-12-01 06:00:00,16,15,3,512.0,24.1,390661.0,13.0,-8.5,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1000,2021-12-10 13:00:00,2021-12-10 17:00:00,5,5,0,319.0,20.9,14277.0,4.5,-1.0,1.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1001,2021-12-12 22:00:00,2021-12-13 07:00:00,10,8,0,331.0,21.3,29134.0,8.4,-3.9,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1002,2021-12-13 11:00:00,2021-12-13 12:00:00,2,2,0,334.0,19.9,23656.0,6.1,1.3,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1003,2021-12-13 19:00:00,2021-12-13 21:00:00,3,3,0,311.0,18.4,20764.0,6.2,3.6,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1004,2021-12-14 02:00:00,2021-12-14 03:00:00,2,2,0,322.0,18.0,35076.0,2.9,0.4,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1006,2021-12-19 14:00:00,2021-12-20 02:00:00,13,12,11,507.0,29.6,380281.0,17.8,-12.3,-36.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1007,2021-12-21 03:00:00,2021-12-21 05:00:00,3,3,0,666.0,1.2,320395.0,5.4,1.1,-20.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1008,2021-12-27 10:00:00,2021-12-27 19:00:00,10,10,6,417.0,29.5,499066.0,13.3,-6.1,-26.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1009,2021-12-28 06:00:00,2021-12-28 10:00:00,5,5,0,439.0,2.5,456518.0,8.8,-1.7,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1010,2021-12-29 17:00:00,2021-12-30 07:00:00,15,15,4,427.0,24.1,367636.0,17.4,-0.1,-10.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1013,2022-01-03 04:00:00,2022-01-03 05:00:00,2,1,1,595.0,3.7,338468.0,7.2,-4.0,-25.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1014,2022-01-08 09:00:00,2022-01-09 08:00:00,24,22,13,504.0,45.2,413677.0,18.4,-6.9,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1015,2022-01-14 13:00:00,2022-01-15 00:00:00,12,11,2,425.0,16.7,262936.0,15.8,-13.8,-91.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1016,2022-01-15 04:00:00,2022-01-15 05:00:00,2,2,0,463.0,13.3,193434.0,4.3,-0.4,-55.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1017,2022-01-15 13:00:00,2022-01-16 00:00:00,12,12,1,577.0,12.8,407480.0,11.4,-4.4,-50.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1018,2022-01-19 00:00:00,2022-01-19 05:00:00,6,3,1,661.0,5.2,358057.0,8.7,-6.1,-44.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1019,2022-01-24 11:00:00,2022-01-25 15:00:00,29,26,7,391.0,40.8,261397.0,11.4,-7.5,-35.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1021,2022-02-01 23:00:00,2022-02-02 07:00:00,9,8,1,476.0,12.2,197141.0,12.7,-4.0,-20.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1022,2022-02-03 00:00:00,2022-02-03 14:00:00,15,13,7,573.0,14.0,299789.0,19.1,-17.9,-66.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1023,2022-02-03 23:00:00,2022-02-04 03:00:00,5,5,2,578.0,15.8,117900.0,7.3,-1.9,-62.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1024,2022-02-04 17:00:00,2022-02-04 18:00:00,2,2,0,494.0,2.4,119357.0,9.9,-9.3,-62.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1025,2022-02-10 06:00:00,2022-02-10 20:00:00,15,14,0,419.0,15.1,117822.0,14.1,-12.7,-60.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1026,2022-02-11 10:00:00,2022-02-11 23:00:00,14,13,13,568.0,26.3,371904.0,18.4,-8.8,-37.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1027,2022-02-18 07:00:00,2022-02-18 20:00:00,14,14,0,346.0,17.3,31773.0,9.7,-6.8,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1028,2022-02-19 04:00:00,2022-02-19 13:00:00,10,10,0,373.0,14.9,47612.0,9.4,-4.9,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1029,2022-02-19 22:00:00,2022-02-20 05:00:00,8,7,4,524.0,19.2,208656.0,9.9,-6.3,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1030,2022-02-27 02:00:00,2022-02-27 10:00:00,9,8,1,437.0,16.8,165361.0,13.3,-8.2,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1032,2022-03-03 17:00:00,2022-03-03 19:00:00,3,3,0,384.0,23.4,35990.0,5.9,-0.8,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1033,2022-03-05 14:00:00,2022-03-05 17:00:00,4,4,0,498.0,5.5,437605.0,8.4,-4.8,-56.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1034,2022-03-05 21:00:00,2022-03-06 00:00:00,4,4,0,565.0,2.9,280438.0,7.4,-5.7,-56.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+1036,2022-03-06 10:00:00,2022-03-06 12:00:00,3,3,0,531.0,1.6,275026.0,5.1,-2.8,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1037,2022-03-10 18:00:00,2022-03-11 01:00:00,8,8,2,384.0,18.4,45488.0,16.1,-6.3,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1038,2022-03-11 12:00:00,2022-03-11 13:00:00,2,2,0,405.0,14.7,37008.0,10.6,-2.5,-51.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1039,2022-03-13 11:00:00,2022-03-14 18:00:00,32,32,28,535.0,35.7,382160.0,25.9,-20.0,-85.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1040,2022-03-15 09:00:00,2022-03-15 10:00:00,2,2,0,382.0,3.5,281400.0,9.2,5.9,-35.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1041,2022-03-19 22:00:00,2022-03-20 07:00:00,10,10,0,325.0,18.4,44028.0,9.6,-6.0,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1042,2022-03-21 19:00:00,2022-03-21 23:00:00,5,5,0,334.0,20.3,33123.0,7.3,-2.4,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1043,2022-03-22 18:00:00,2022-03-22 20:00:00,3,3,0,343.0,15.6,75020.0,8.2,-4.3,-8.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1045,2022-03-24 08:00:00,2022-03-24 11:00:00,4,4,0,567.0,4.8,281572.0,6.5,-0.6,-14.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1046,2022-03-27 05:00:00,2022-03-28 00:00:00,20,17,4,526.0,10.9,380026.0,12.4,-5.8,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1047,2022-03-31 02:00:00,2022-04-01 11:00:00,34,33,24,595.0,32.4,430242.0,23.4,-8.1,-46.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1049,2022-04-02 01:00:00,2022-04-02 02:00:00,2,2,1,570.0,5.8,315880.0,9.7,-4.2,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1050,2022-04-02 07:00:00,2022-04-02 09:00:00,3,3,0,559.0,2.8,303823.0,4.2,-0.8,-45.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1052,2022-04-09 08:00:00,2022-04-09 15:00:00,8,7,6,377.0,34.9,35747.0,12.7,-6.5,-48.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1053,2022-04-09 22:00:00,2022-04-10 09:00:00,12,8,7,490.0,17.3,329623.0,17.8,-10.5,-48.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1055,2022-04-14 14:00:00,2022-04-15 07:00:00,18,17,7,546.0,18.0,132459.0,20.5,-9.3,-81.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1056,2022-04-15 22:00:00,2022-04-16 07:00:00,10,8,2,675.0,4.5,379042.0,8.9,2.8,-28.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1057,2022-04-20 19:00:00,2022-04-21 09:00:00,15,15,0,406.0,16.5,187633.0,7.8,-4.7,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1058,2022-04-27 11:00:00,2022-04-27 14:00:00,4,4,1,476.0,17.0,172659.0,10.9,-9.8,-29.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1059,2022-04-28 07:00:00,2022-04-28 08:00:00,2,2,1,486.0,2.9,130980.0,9.5,-5.5,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1060,2022-04-30 01:00:00,2022-04-30 02:00:00,2,2,1,503.0,5.2,228093.0,10.8,-4.8,-37.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1061,2022-05-08 11:00:00,2022-05-09 14:00:00,28,28,0,346.0,17.8,40931.0,7.5,-5.7,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1062,2022-05-11 14:00:00,2022-05-12 20:00:00,31,31,0,330.0,24.7,84695.0,10.8,-9.4,-35.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1063,2022-05-14 06:00:00,2022-05-15 03:00:00,22,21,7,500.0,28.1,317481.0,18.5,-5.3,-19.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1064,2022-05-15 07:00:00,2022-05-15 10:00:00,4,3,0,573.0,6.9,364258.0,10.4,-0.6,-8.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1067,2022-05-21 00:00:00,2022-05-21 01:00:00,2,2,0,555.0,1.9,1002389.0,6.1,-4.2,-25.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1068,2022-05-26 18:00:00,2022-05-27 02:00:00,9,9,0,324.0,20.2,33386.0,6.8,0.9,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1069,2022-05-27 06:00:00,2022-05-27 15:00:00,10,9,7,417.0,44.7,216786.0,14.5,-9.1,-63.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1070,2022-05-29 09:00:00,2022-05-29 20:00:00,12,11,3,627.0,1.2,565870.0,8.0,-4.1,-43.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1072,2022-06-06 11:00:00,2022-06-07 00:00:00,14,14,6,329.0,43.2,59802.0,11.7,-6.2,-22.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1073,2022-06-10 11:00:00,2022-06-10 12:00:00,2,2,0,319.0,14.7,34533.0,5.3,-3.7,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1074,2022-06-11 02:00:00,2022-06-11 19:00:00,18,18,2,361.0,26.1,58496.0,7.8,-5.1,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1075,2022-06-12 07:00:00,2022-06-13 03:00:00,21,21,1,490.0,7.6,367085.0,14.8,-5.2,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1076,2022-06-15 05:00:00,2022-06-15 10:00:00,6,5,3,609.0,8.1,456183.0,12.5,-2.3,-31.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+1077,2022-06-25 18:00:00,2022-06-25 22:00:00,5,4,1,456.0,4.2,372307.0,12.5,-9.7,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1078,2022-06-26 13:00:00,2022-06-26 22:00:00,10,10,1,664.0,3.7,476289.0,7.7,-2.1,-35.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1079,2022-07-01 17:00:00,2022-07-02 08:00:00,16,14,3,356.0,31.8,38353.0,13.5,-11.8,-54.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1080,2022-07-02 21:00:00,2022-07-03 19:00:00,23,23,7,343.0,36.7,42652.0,11.2,-1.8,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1081,2022-07-03 23:00:00,2022-07-04 10:00:00,12,11,10,380.0,50.6,345221.0,17.8,-6.9,-29.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1083,2022-07-06 01:00:00,2022-07-06 10:00:00,10,9,0,346.0,21.5,42123.0,7.3,-3.2,5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1084,2022-07-06 18:00:00,2022-07-06 20:00:00,3,3,0,329.0,17.1,50144.0,5.7,0.1,-76.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1085,2022-07-07 07:00:00,2022-07-08 09:00:00,27,25,14,411.0,49.4,237907.0,22.1,-16.9,-81.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1086,2022-07-11 17:00:00,2022-07-11 19:00:00,3,1,3,360.0,23.0,42087.0,15.5,-8.7,-23.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1088,2022-07-12 09:00:00,2022-07-12 10:00:00,2,0,2,450.0,12.6,201308.0,15.4,7.1,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1090,2022-07-15 01:00:00,2022-07-16 17:00:00,41,37,10,557.0,0.6,1434512.0,7.5,-5.1,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1091,2022-07-18 22:00:00,2022-07-19 09:00:00,12,7,7,488.0,23.3,142386.0,15.3,-10.9,-62.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1092,2022-07-19 13:00:00,2022-07-19 16:00:00,4,4,1,456.0,1.0,50937.0,10.3,-10.2,-62.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1093,2022-07-21 12:00:00,2022-07-22 01:00:00,14,13,9,451.0,33.8,556407.0,19.5,-6.9,-24.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1095,2022-07-23 03:00:00,2022-07-23 10:00:00,8,8,6,649.0,10.5,783551.0,13.0,-4.0,-23.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+1096,2022-07-31 15:00:00,2022-07-31 22:00:00,8,5,0,426.0,19.5,127152.0,13.5,-0.1,-4.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1097,2022-08-06 17:00:00,2022-08-06 18:00:00,2,2,0,344.0,15.7,24870.0,7.5,5.9,-19.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1098,2022-08-07 06:00:00,2022-08-07 15:00:00,10,9,1,438.0,15.7,112584.0,13.4,-10.1,-59.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1099,2022-08-07 19:00:00,2022-08-08 02:00:00,8,5,6,614.0,11.2,425297.0,13.0,-3.6,-59.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1100,2022-08-12 01:00:00,2022-08-12 10:00:00,10,10,2,594.0,2.7,837102.0,9.2,-3.0,-32.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1101,2022-08-17 03:00:00,2022-08-18 05:00:00,27,21,14,570.0,16.5,284687.0,17.2,-14.0,-50.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1102,2022-08-19 17:00:00,2022-08-19 22:00:00,6,1,6,705.0,7.1,509230.0,9.7,-5.9,-38.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1103,2022-08-27 04:00:00,2022-08-27 22:00:00,19,18,2,417.0,28.5,166365.0,12.7,-6.4,-34.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1104,2022-08-29 03:00:00,2022-08-29 06:00:00,4,4,3,463.0,18.7,168106.0,10.3,-4.8,-13.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1106,2022-08-30 12:00:00,2022-08-30 22:00:00,11,11,5,614.0,5.3,459391.0,13.5,-2.3,-10.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1107,2022-09-03 01:00:00,2022-09-03 06:00:00,6,6,2,450.0,35.5,87340.0,8.9,-5.2,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1109,2022-09-04 01:00:00,2022-09-04 08:00:00,8,6,8,713.0,8.5,446776.0,10.7,-7.1,-71.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1112,2022-09-14 07:00:00,2022-09-16 01:00:00,43,41,16,342.0,57.9,91134.0,16.0,-5.5,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1113,2022-09-16 07:00:00,2022-09-16 08:00:00,2,2,0,346.0,17.6,28954.0,9.1,4.3,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1116,2022-09-23 03:00:00,2022-09-23 04:00:00,2,2,0,415.0,16.2,74378.0,7.5,0.7,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1117,2022-09-26 08:00:00,2022-09-27 22:00:00,39,39,21,657.0,84.4,1111194.0,25.0,-11.0,-22.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+1118,2022-09-30 05:00:00,2022-09-30 23:00:00,19,13,6,590.0,4.2,539488.0,11.7,-7.1,-34.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1119,2022-10-02 04:00:00,2022-10-02 07:00:00,4,3,0,451.0,1.3,474571.0,7.9,3.4,-40.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1120,2022-10-02 20:00:00,2022-10-03 04:00:00,9,8,1,556.0,2.4,485832.0,8.3,-7.5,-40.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1121,2022-10-03 11:00:00,2022-10-03 20:00:00,10,8,7,535.0,7.4,629291.0,14.4,-8.0,-32.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1122,2022-10-14 03:00:00,2022-10-15 02:00:00,24,21,6,460.0,26.7,268489.0,16.5,-11.2,-62.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1123,2022-10-21 09:00:00,2022-10-21 13:00:00,5,3,0,374.0,11.9,23622.0,6.3,-2.9,-43.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1124,2022-10-21 17:00:00,2022-10-22 20:00:00,28,27,0,371.0,22.4,111540.0,11.7,-10.2,-76.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1125,2022-10-23 16:00:00,2022-10-23 19:00:00,4,3,1,542.0,11.3,352825.0,11.8,0.6,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1126,2022-10-26 21:00:00,2022-10-27 04:00:00,8,8,0,374.0,17.2,45310.0,5.3,-2.3,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1129,2022-10-28 19:00:00,2022-10-29 01:00:00,7,7,1,548.0,7.1,375643.0,11.6,-5.2,-43.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1131,2022-11-02 17:00:00,2022-11-03 01:00:00,9,9,1,505.0,1.8,1015123.0,9.4,-3.9,-59.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1132,2022-11-03 17:00:00,2022-11-04 02:00:00,10,8,0,633.0,2.8,437157.0,8.7,-4.2,-59.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+1133,2022-11-07 08:00:00,2022-11-07 19:00:00,12,12,5,406.0,23.4,38006.0,14.2,-9.9,-92.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1134,2022-11-11 09:00:00,2022-11-12 04:00:00,20,14,2,420.0,20.8,288963.0,12.8,-5.7,-20.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1135,2022-11-18 08:00:00,2022-11-18 09:00:00,2,2,0,317.0,22.3,28421.0,6.2,-2.3,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1136,2022-11-18 18:00:00,2022-11-19 00:00:00,7,4,1,352.0,16.8,160892.0,9.9,-6.9,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1138,2022-11-20 14:00:00,2022-11-20 18:00:00,5,5,0,350.0,19.3,68394.0,10.3,-7.2,-4.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1139,2022-11-23 09:00:00,2022-11-24 08:00:00,24,23,0,318.0,30.5,37403.0,5.5,-2.9,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1140,2022-11-24 17:00:00,2022-11-25 09:00:00,17,14,7,473.0,43.4,369603.0,14.7,-8.9,-22.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1142,2022-11-28 10:00:00,2022-11-28 12:00:00,3,3,0,628.0,3.5,386670.0,9.3,1.1,-43.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1143,2022-11-30 11:00:00,2022-11-30 12:00:00,2,2,0,653.0,4.1,386263.0,7.9,-1.8,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1144,2022-11-30 16:00:00,2022-12-01 10:00:00,19,15,12,752.0,3.8,955681.0,11.4,-5.4,-46.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1145,2022-12-01 17:00:00,2022-12-01 20:00:00,4,4,0,829.0,1.3,401565.0,5.4,-1.8,-34.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1148,2022-12-07 08:00:00,2022-12-07 21:00:00,14,12,12,467.0,43.6,268379.0,17.6,-12.7,-63.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1150,2022-12-18 21:00:00,2022-12-19 10:00:00,14,13,6,341.0,41.7,70763.0,14.4,-12.0,-38.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1151,2022-12-20 00:00:00,2022-12-20 09:00:00,10,10,1,358.0,15.1,117886.0,14.0,-0.2,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1152,2022-12-20 17:00:00,2022-12-20 19:00:00,3,3,1,339.0,1.8,107479.0,13.5,-6.4,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1153,2022-12-21 08:00:00,2022-12-21 10:00:00,3,3,0,369.0,10.0,27014.0,15.2,-5.5,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1155,2022-12-23 22:00:00,2022-12-24 04:00:00,7,7,0,618.0,2.6,408854.0,9.6,-4.6,-40.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1156,2022-12-24 21:00:00,2022-12-24 22:00:00,2,1,2,710.0,0.7,1006904.0,5.8,0.7,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1158,2022-12-25 21:00:00,2022-12-26 08:00:00,12,12,10,635.0,0.7,894234.0,9.4,-5.6,-62.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+1159,2023-01-04 02:00:00,2023-01-04 03:00:00,2,1,1,428.0,17.3,38751.0,12.1,-9.6,-61.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1160,2023-01-04 07:00:00,2023-01-05 11:00:00,29,29,13,418.0,25.4,65744.0,20.0,-9.3,-61.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1161,2023-01-13 22:00:00,2023-01-14 02:00:00,5,5,1,509.0,6.4,392900.0,8.3,-5.3,-46.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1162,2023-01-14 07:00:00,2023-01-14 08:00:00,2,2,0,540.0,2.3,375335.0,7.8,2.8,-46.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1163,2023-01-16 00:00:00,2023-01-16 06:00:00,7,6,3,521.0,20.1,191783.0,6.9,0.3,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1164,2023-01-17 22:00:00,2023-01-18 02:00:00,5,4,2,444.0,17.0,112844.0,14.9,-6.5,-31.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1165,2023-01-21 08:00:00,2023-01-21 15:00:00,8,8,0,499.0,6.7,513824.0,8.4,-4.3,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1167,2023-01-23 12:00:00,2023-01-23 15:00:00,4,2,0,464.0,2.9,305475.0,7.9,-6.7,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1168,2023-01-30 16:00:00,2023-01-30 20:00:00,5,5,0,398.0,16.2,54327.0,6.8,-1.5,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1169,2023-02-01 16:00:00,2023-02-01 19:00:00,4,3,2,403.0,23.1,84866.0,9.8,-4.3,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1170,2023-02-05 19:00:00,2023-02-06 02:00:00,8,8,0,374.0,18.6,176466.0,10.2,-5.4,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1172,2023-02-14 23:00:00,2023-02-15 10:00:00,12,12,6,354.0,26.8,65833.0,11.8,-11.4,-72.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1174,2023-02-16 01:00:00,2023-02-17 01:00:00,25,22,18,506.0,26.9,665918.0,21.9,-12.7,-53.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1175,2023-02-20 11:00:00,2023-02-20 14:00:00,4,0,2,429.0,12.4,222188.0,14.3,-0.9,-50.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1176,2023-02-21 08:00:00,2023-02-21 10:00:00,3,2,0,415.0,7.6,87830.0,13.5,-10.5,-50.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1177,2023-02-23 20:00:00,2023-02-23 23:00:00,4,0,3,661.0,7.0,319007.0,9.9,-3.4,-26.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1178,2023-02-26 04:00:00,2023-02-26 10:00:00,7,5,5,504.0,27.3,170078.0,8.5,-4.1,-86.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1179,2023-02-26 19:00:00,2023-02-27 07:00:00,13,12,13,735.8,20.9,823684.0,15.7,-12.5,-132.0,True,Intense Storm (-200 to -100 nT),Interplanetary Shock
+1180,2023-02-27 11:00:00,2023-02-27 21:00:00,11,4,11,846.0,8.1,1081398.0,15.8,-12.9,-132.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1182,2023-03-03 12:00:00,2023-03-03 15:00:00,4,2,1,671.0,2.8,404675.0,8.7,-4.0,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1183,2023-03-03 23:00:00,2023-03-04 06:00:00,8,5,1,733.0,2.5,435973.0,7.4,-2.9,-21.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1186,2023-03-12 11:00:00,2023-03-12 13:00:00,3,3,0,383.0,17.2,24555.0,6.4,0.7,6.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1187,2023-03-13 20:00:00,2023-03-14 13:00:00,18,16,4,425.0,27.1,228337.0,13.8,-4.8,-31.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1188,2023-03-14 20:00:00,2023-03-14 21:00:00,2,2,0,403.0,13.5,148040.0,6.8,-2.0,-31.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1189,2023-03-15 04:00:00,2023-03-15 15:00:00,12,9,10,556.0,21.4,371223.0,23.3,-1.2,-39.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1190,2023-03-15 20:00:00,2023-03-16 00:00:00,5,2,2,528.0,10.3,166611.0,13.1,-9.3,-39.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1191,2023-03-23 09:00:00,2023-03-24 13:00:00,29,29,16,501.0,30.2,154522.0,20.5,-16.1,-163.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1193,2023-03-26 11:00:00,2023-03-27 01:00:00,15,11,3,606.0,0.5,891456.0,6.7,-0.7,-20.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1194,2023-03-27 09:00:00,2023-03-27 15:00:00,7,7,0,419.0,0.3,606924.0,7.3,0.2,-15.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1196,2023-04-10 04:00:00,2023-04-10 09:00:00,6,6,5,426.0,29.8,159031.0,12.3,-6.5,-41.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1199,2023-04-17 02:00:00,2023-04-17 05:00:00,4,4,0,337.0,14.0,68010.0,6.6,2.5,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1200,2023-04-18 14:00:00,2023-04-18 21:00:00,8,6,8,616.0,16.1,326694.0,17.5,-0.5,-36.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1201,2023-04-20 03:00:00,2023-04-20 06:00:00,4,4,0,426.0,5.8,10347.0,10.6,8.7,-8.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1202,2023-04-23 12:00:00,2023-04-25 00:00:00,37,35,29,711.0,18.9,1569135.0,33.6,-32.4,-213.0,True,Severe Storm (<= -200 nT),ICME (Catalog Confirmed)
+1203,2023-05-06 01:00:00,2023-05-06 12:00:00,12,11,9,542.0,32.6,423395.0,17.8,-13.0,-67.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1204,2023-05-07 10:00:00,2023-05-08 03:00:00,18,18,9,489.0,39.2,276594.0,17.1,-6.1,-29.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1205,2023-05-09 23:00:00,2023-05-10 12:00:00,14,11,13,668.0,36.1,1107518.0,18.5,-3.6,-19.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1206,2023-05-12 07:00:00,2023-05-12 18:00:00,12,10,6,563.0,13.7,422912.0,13.1,0.4,-16.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1207,2023-05-13 19:00:00,2023-05-13 20:00:00,2,2,0,432.0,3.8,46265.0,12.4,-3.4,-24.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1208,2023-05-19 16:00:00,2023-05-20 17:00:00,26,26,17,559.0,31.7,751763.0,16.3,-14.2,-57.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1210,2023-05-21 20:00:00,2023-05-21 22:00:00,3,2,0,537.0,11.4,202434.0,10.9,-8.9,-40.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1212,2023-05-25 12:00:00,2023-05-25 13:00:00,2,2,0,596.0,1.8,364181.0,4.3,-1.2,-18.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1214,2023-06-04 03:00:00,2023-06-04 11:00:00,9,9,0,341.0,22.1,56610.0,8.5,-5.1,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1215,2023-06-04 15:00:00,2023-06-04 18:00:00,4,3,0,346.0,14.1,47377.0,11.5,-6.1,-16.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1216,2023-06-09 18:00:00,2023-06-09 21:00:00,4,4,0,304.0,18.8,17189.0,5.1,-3.9,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1217,2023-06-10 05:00:00,2023-06-10 08:00:00,4,4,0,303.0,15.9,29416.0,2.9,-0.8,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1218,2023-06-10 15:00:00,2023-06-11 09:00:00,19,18,3,388.0,30.6,212256.0,14.4,-1.6,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1219,2023-06-15 13:00:00,2023-06-16 14:00:00,26,26,15,682.0,42.0,567184.0,16.3,-10.6,-72.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1222,2023-06-24 21:00:00,2023-06-25 00:00:00,4,3,1,501.0,5.2,398320.0,11.5,-9.2,-57.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1223,2023-06-25 21:00:00,2023-06-26 00:00:00,4,3,0,576.0,2.1,362923.0,7.4,-0.5,-37.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1225,2023-07-05 12:00:00,2023-07-05 14:00:00,3,3,0,346.0,19.3,27193.0,5.0,2.4,-2.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1226,2023-07-05 18:00:00,2023-07-06 06:00:00,13,9,0,432.0,15.2,93443.0,11.2,-1.2,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1227,2023-07-13 03:00:00,2023-07-13 07:00:00,5,5,0,312.0,21.3,23428.0,5.5,-1.2,-43.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1228,2023-07-13 12:00:00,2023-07-14 01:00:00,14,10,1,341.0,19.9,73603.0,12.3,-3.9,-43.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1229,2023-07-14 09:00:00,2023-07-14 11:00:00,3,3,0,356.0,15.4,85558.0,4.6,-0.9,-34.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1230,2023-07-14 16:00:00,2023-07-15 05:00:00,14,14,7,429.0,34.2,226466.0,15.6,-8.9,-34.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1233,2023-07-16 03:00:00,2023-07-16 09:00:00,7,6,0,374.0,0.4,508318.0,7.3,-2.9,-53.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1234,2023-07-16 20:00:00,2023-07-17 04:00:00,9,9,5,498.0,7.1,910650.0,14.2,-10.6,-53.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1235,2023-07-17 09:00:00,2023-07-17 20:00:00,12,9,0,582.0,4.7,924270.0,8.7,-7.1,-48.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1236,2023-07-19 02:00:00,2023-07-19 14:00:00,13,12,0,434.0,2.1,2362558.0,5.4,-1.2,-13.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1237,2023-07-20 17:00:00,2023-07-21 01:00:00,9,7,2,423.0,13.7,561058.0,10.9,-6.1,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1238,2023-07-21 21:00:00,2023-07-22 00:00:00,4,2,2,419.0,12.5,165585.0,12.8,-9.3,-34.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1239,2023-07-24 23:00:00,2023-07-25 00:00:00,2,2,0,397.0,3.5,320423.0,5.1,-1.9,-25.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1240,2023-07-25 21:00:00,2023-07-26 23:00:00,27,24,3,574.0,9.7,1087782.0,11.3,-8.1,-52.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1241,2023-07-30 08:00:00,2023-07-30 10:00:00,3,2,1,522.0,1.4,342834.0,4.7,-1.0,-20.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1242,2023-08-01 11:00:00,2023-08-01 18:00:00,8,8,2,396.0,26.7,114354.0,11.9,-3.4,-45.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1243,2023-08-02 05:00:00,2023-08-02 07:00:00,3,3,0,395.0,7.0,24117.0,11.4,-4.7,-45.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1244,2023-08-02 15:00:00,2023-08-02 18:00:00,4,4,0,380.0,15.9,58395.0,8.0,-6.3,-44.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1245,2023-08-02 23:00:00,2023-08-03 00:00:00,2,2,0,365.0,13.3,34233.0,5.8,0.5,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1247,2023-08-04 08:00:00,2023-08-05 10:00:00,27,25,8,432.0,20.1,206154.0,21.1,-15.1,-93.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1248,2023-08-05 17:00:00,2023-08-05 18:00:00,2,2,0,364.0,0.8,416279.0,4.4,3.1,-63.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1250,2023-08-07 12:00:00,2023-08-08 02:00:00,15,10,10,620.0,2.5,725464.0,10.9,-6.2,-31.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1252,2023-08-16 03:00:00,2023-08-16 04:00:00,2,2,0,284.0,16.0,16796.0,4.2,-0.3,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1254,2023-08-17 17:00:00,2023-08-18 23:00:00,31,29,4,502.0,30.0,360890.0,14.0,-5.9,-9.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1255,2023-08-19 20:00:00,2023-08-21 02:00:00,31,27,0,642.0,3.1,416307.0,9.2,-4.7,-9.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1256,2023-08-21 06:00:00,2023-08-21 13:00:00,8,8,1,633.0,2.8,381563.0,6.4,-1.7,-9.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1257,2023-08-25 03:00:00,2023-08-25 07:00:00,5,4,0,434.0,2.1,246120.0,3.0,-0.8,-7.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1258,2023-09-01 23:00:00,2023-09-02 15:00:00,17,17,4,716.0,5.2,462725.0,8.5,-7.7,-62.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1259,2023-09-02 23:00:00,2023-09-03 04:00:00,6,6,6,546.0,25.2,43372.0,7.4,-5.7,-41.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1260,2023-09-12 10:00:00,2023-09-13 02:00:00,17,15,7,434.0,60.7,101132.0,18.4,-16.3,-82.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1262,2023-09-14 19:00:00,2023-09-14 21:00:00,3,2,2,513.0,18.5,91312.0,10.1,-2.8,-35.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1263,2023-09-17 03:00:00,2023-09-17 06:00:00,4,4,1,487.0,12.8,229825.0,8.9,1.5,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1264,2023-09-17 10:00:00,2023-09-17 11:00:00,2,2,0,454.0,7.4,188783.0,7.7,4.1,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1266,2023-09-18 13:00:00,2023-09-19 17:00:00,29,29,11,643.0,9.9,541158.0,21.6,-10.4,-85.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1267,2023-09-19 23:00:00,2023-09-20 00:00:00,2,2,0,578.0,3.6,40480.0,6.8,-0.8,-42.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1269,2023-09-24 20:00:00,2023-09-26 12:00:00,41,40,29,483.0,58.6,340597.0,32.9,-12.3,-69.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1270,2023-09-27 07:00:00,2023-09-27 19:00:00,13,7,1,475.0,23.0,239396.0,6.0,-2.4,-26.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1272,2023-10-08 22:00:00,2023-10-09 06:00:00,9,9,0,326.0,23.7,24879.0,4.9,-1.6,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1273,2023-10-13 02:00:00,2023-10-14 06:00:00,29,25,19,541.0,42.9,1044825.0,23.0,-7.4,-12.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+1274,2023-10-18 04:00:00,2023-10-18 09:00:00,6,6,1,333.0,26.5,48590.0,6.7,-2.1,-38.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1276,2023-10-21 04:00:00,2023-10-21 11:00:00,8,7,0,341.0,14.9,29849.0,10.0,-9.2,-88.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1278,2023-10-26 01:00:00,2023-10-26 22:00:00,22,18,0,536.0,22.4,408639.0,12.1,-9.5,-48.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1279,2023-10-28 05:00:00,2023-10-28 08:00:00,4,3,2,451.0,18.8,211116.0,10.7,-5.3,-60.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1280,2023-10-28 16:00:00,2023-10-28 20:00:00,5,3,0,517.0,8.2,312186.0,10.1,-1.8,-58.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1281,2023-10-29 00:00:00,2023-10-29 01:00:00,2,2,0,563.0,5.9,307098.0,7.0,-3.1,-58.0,True,Moderate Storm (-100 to -50 nT),High-Speed Stream (HSS)
+1282,2023-11-04 14:00:00,2023-11-05 01:00:00,12,12,9,346.0,52.3,57044.0,15.4,-11.7,-163.0,True,Intense Storm (-200 to -100 nT),Unclassified Solar Wind Transient
+1283,2023-11-05 05:00:00,2023-11-07 05:00:00,49,39,28,732.0,43.6,513972.0,37.4,-23.4,-163.0,True,Intense Storm (-200 to -100 nT),Interplanetary Shock
+1285,2023-11-07 17:00:00,2023-11-07 18:00:00,2,2,0,691.0,3.2,304553.0,7.1,1.7,-39.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1286,2023-11-08 00:00:00,2023-11-08 08:00:00,9,7,2,702.0,5.3,377491.0,7.9,-0.3,-39.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1289,2023-11-12 21:00:00,2023-11-13 19:00:00,23,19,6,478.0,30.1,70102.0,14.2,-6.9,-38.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1290,2023-11-20 07:00:00,2023-11-21 05:00:00,23,23,4,319.0,33.1,122014.0,11.1,-2.3,-54.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1291,2023-11-21 09:00:00,2023-11-21 15:00:00,7,6,2,374.0,22.2,122940.0,11.0,-8.6,-59.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1292,2023-11-21 19:00:00,2023-11-22 10:00:00,16,16,5,578.0,17.8,425758.0,12.9,-9.0,-59.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1293,2023-11-25 09:00:00,2023-11-25 14:00:00,6,6,6,572.0,18.3,443863.0,15.5,-6.6,-90.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1294,2023-12-01 00:00:00,2023-12-02 16:00:00,41,40,21,532.0,47.3,529545.0,25.6,-22.3,-108.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1297,2023-12-03 16:00:00,2023-12-03 17:00:00,2,2,0,415.0,17.5,35215.0,4.5,2.0,-37.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1299,2023-12-04 21:00:00,2023-12-05 11:00:00,15,15,1,613.0,6.6,325641.0,14.8,-2.1,-36.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1300,2023-12-12 10:00:00,2023-12-12 13:00:00,4,4,1,373.0,13.6,76923.0,12.5,-10.1,-23.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1301,2023-12-13 01:00:00,2023-12-13 02:00:00,2,2,0,368.0,13.4,94844.0,6.9,-4.3,-40.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1302,2023-12-13 23:00:00,2023-12-14 04:00:00,6,6,1,377.0,9.2,57950.0,14.5,-10.2,-78.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1303,2023-12-15 12:00:00,2023-12-15 23:00:00,12,9,8,491.0,32.6,206626.0,20.0,-4.9,-35.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1304,2023-12-17 08:00:00,2023-12-17 21:00:00,14,14,11,530.0,22.3,427416.0,15.1,-10.3,-77.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1305,2023-12-18 06:00:00,2023-12-18 11:00:00,6,4,4,478.0,23.3,83565.0,11.5,-10.6,-69.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1306,2023-12-18 22:00:00,2023-12-19 07:00:00,10,8,5,714.0,7.9,456061.0,9.1,-1.5,-43.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1307,2023-12-19 20:00:00,2023-12-20 04:00:00,9,7,0,597.0,2.8,317102.0,7.0,-4.2,-33.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1308,2023-12-29 08:00:00,2023-12-29 12:00:00,5,5,0,387.0,20.8,51881.0,6.5,-3.7,5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1309,2024-01-01 09:00:00,2024-01-01 10:00:00,2,2,0,331.0,17.0,31844.0,5.7,-3.8,-27.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1312,2024-01-15 12:00:00,2024-01-15 13:00:00,2,2,0,348.0,17.0,43687.0,6.2,-0.2,-13.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1313,2024-01-15 20:00:00,2024-01-15 22:00:00,3,3,0,357.0,16.6,68614.0,6.4,-4.0,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1314,2024-01-22 18:00:00,2024-01-22 21:00:00,4,4,0,462.0,10.7,123437.0,12.5,-4.9,-11.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1317,2024-01-29 00:00:00,2024-01-29 01:00:00,2,2,0,462.0,5.2,245556.0,7.7,-2.5,-10.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1318,2024-02-04 01:00:00,2024-02-04 04:00:00,4,4,0,320.0,16.7,38366.0,4.8,-0.9,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1319,2024-02-06 07:00:00,2024-02-06 14:00:00,8,8,0,543.0,4.4,350588.0,7.6,0.2,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1320,2024-02-11 01:00:00,2024-02-12 02:00:00,26,26,16,732.0,18.1,3335564.0,14.8,-7.4,-21.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+1323,2024-02-23 10:00:00,2024-02-23 11:00:00,2,2,0,328.0,14.3,20611.0,3.1,-1.4,-6.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1324,2024-02-24 17:00:00,2024-02-25 03:00:00,11,8,1,405.0,22.1,237938.0,10.9,-5.4,-27.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1325,2024-02-25 13:00:00,2024-02-26 00:00:00,12,8,0,396.0,13.5,102760.0,12.7,-1.8,-18.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1326,2024-03-03 04:00:00,2024-03-04 06:00:00,27,27,14,367.0,47.6,180223.0,20.0,-15.3,-112.0,True,Intense Storm (-200 to -100 nT),Stream Interaction Region (SIR / CIR)
+1327,2024-03-04 22:00:00,2024-03-04 23:00:00,2,2,0,407.0,1.9,343284.0,11.0,-0.9,-40.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1328,2024-03-07 01:00:00,2024-03-07 05:00:00,5,5,1,413.0,14.5,93404.0,3.4,-1.5,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1330,2024-03-18 20:00:00,2024-03-19 00:00:00,5,5,1,349.0,19.1,95062.0,10.4,-7.1,-25.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1331,2024-03-20 21:00:00,2024-03-21 20:00:00,24,21,8,376.0,31.6,103268.0,12.7,-11.4,-74.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1333,2024-03-23 01:00:00,2024-03-23 23:00:00,23,20,14,511.0,47.9,288964.0,16.3,-10.8,-128.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1335,2024-03-24 14:00:00,2024-03-25 23:00:00,34,34,24,852.0,21.1,869920.0,30.8,-15.8,-128.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1336,2024-03-26 05:00:00,2024-03-26 16:00:00,12,9,1,645.0,4.9,98600.0,6.2,-1.3,-50.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1337,2024-03-30 13:00:00,2024-03-30 14:00:00,2,2,0,335.0,17.2,24657.0,7.4,2.3,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1338,2024-03-31 01:00:00,2024-03-31 11:00:00,11,11,2,533.0,6.9,527149.0,9.5,-2.1,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1339,2024-04-01 01:00:00,2024-04-01 06:00:00,6,6,0,527.0,3.3,472026.0,7.7,-3.6,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1341,2024-04-04 06:00:00,2024-04-04 07:00:00,2,2,0,371.0,22.5,37658.0,10.0,0.2,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1344,2024-04-15 19:00:00,2024-04-15 20:00:00,2,2,1,369.0,15.0,48305.0,9.6,-6.1,-61.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1345,2024-04-16 01:00:00,2024-04-17 08:00:00,32,31,1,391.0,27.2,98386.0,12.5,-9.2,-65.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1346,2024-04-19 06:00:00,2024-04-19 19:00:00,14,14,9,468.0,24.9,314330.0,16.6,-15.1,-117.0,True,Intense Storm (-200 to -100 nT),Stream Interaction Region (SIR / CIR)
+1348,2024-04-26 14:00:00,2024-04-26 16:00:00,3,2,3,346.0,23.9,38969.0,13.1,-10.7,-51.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1349,2024-04-27 04:00:00,2024-04-27 16:00:00,13,13,6,456.0,19.2,1216347.0,14.6,-5.5,-39.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1350,2024-04-30 13:00:00,2024-05-01 00:00:00,12,7,6,414.0,31.6,68086.0,11.5,-7.9,-26.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1354,2024-05-02 14:00:00,2024-05-02 22:00:00,9,8,9,443.0,27.3,138518.0,20.9,-18.9,-89.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1355,2024-05-05 04:00:00,2024-05-06 01:00:00,22,18,8,378.0,33.9,91991.0,13.7,-10.3,-43.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1356,2024-05-06 07:00:00,2024-05-06 17:00:00,11,8,3,513.0,10.0,304245.0,16.0,-2.2,-17.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1357,2024-05-10 17:00:00,2024-05-14 02:00:00,82,82,57,1006.0,48.1,1235003.0,68.9,-35.3,-406.0,True,Severe Storm (<= -200 nT),ICME (Catalog Confirmed)
+1358,2024-05-16 06:00:00,2024-05-16 14:00:00,9,7,9,491.0,37.2,158758.0,14.0,-8.2,-82.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1359,2024-05-17 14:00:00,2024-05-17 18:00:00,5,5,3,472.0,12.7,153577.0,14.9,-12.8,-88.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1362,2024-05-29 16:00:00,2024-05-29 17:00:00,2,2,0,332.0,16.2,22661.0,10.2,3.1,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1363,2024-05-30 23:00:00,2024-05-31 06:00:00,8,8,1,370.0,24.7,41467.0,8.8,-7.0,-28.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1364,2024-06-02 17:00:00,2024-06-03 03:00:00,11,10,0,334.0,17.4,50598.0,5.6,-2.9,-12.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1365,2024-06-03 09:00:00,2024-06-04 04:00:00,20,20,3,410.8,24.1,445959.0,16.4,-3.9,-23.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1368,2024-06-07 14:00:00,2024-06-07 18:00:00,5,4,4,482.0,19.6,221571.0,12.5,-9.4,-34.0,False,Weak Storm (-50 to -30 nT),Stream Interaction Region (SIR / CIR)
+1369,2024-06-08 04:00:00,2024-06-08 06:00:00,3,1,3,523.0,15.7,125774.0,10.5,7.0,-24.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1370,2024-06-08 15:00:00,2024-06-08 19:00:00,5,4,0,511.0,3.6,257951.0,5.5,-1.8,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1373,2024-06-15 12:00:00,2024-06-15 14:00:00,3,3,2,455.0,15.2,211887.0,14.2,-11.1,-39.0,False,Weak Storm (-50 to -30 nT),Interplanetary Shock
+1374,2024-06-15 18:00:00,2024-06-15 19:00:00,2,2,0,406.0,6.7,158055.0,12.7,5.3,-39.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1376,2024-06-17 23:00:00,2024-06-18 02:00:00,4,3,3,585.0,6.7,289627.0,10.8,1.0,-18.0,False,Non-Geoeffective (> -30 nT),High-Speed Stream (HSS)
+1378,2024-06-27 06:00:00,2024-06-27 10:00:00,5,4,0,349.0,19.3,26821.0,9.8,2.4,-79.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1379,2024-06-27 16:00:00,2024-06-28 22:00:00,31,30,16,488.0,87.4,253982.0,23.4,-20.2,-107.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1381,2024-06-30 10:00:00,2024-06-30 13:00:00,4,4,0,504.0,2.8,237566.0,6.9,-3.7,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1382,2024-06-30 19:00:00,2024-06-30 21:00:00,3,3,0,520.0,2.1,202856.0,6.4,-1.8,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1383,2024-07-04 17:00:00,2024-07-05 04:00:00,12,10,3,358.0,35.8,69765.0,9.2,-2.7,-9.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1385,2024-07-08 01:00:00,2024-07-08 05:00:00,5,5,0,387.0,5.3,241671.0,5.9,-2.1,-14.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1386,2024-07-16 01:00:00,2024-07-16 17:00:00,17,16,3,377.0,16.4,84202.0,17.1,-3.2,-13.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1387,2024-07-23 21:00:00,2024-07-24 09:00:00,13,12,6,325.0,25.8,68317.0,17.5,0.5,2.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1389,2024-07-25 23:00:00,2024-07-26 14:00:00,16,16,7,570.0,18.4,617023.0,18.4,-6.9,-50.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1390,2024-07-30 00:00:00,2024-07-30 10:00:00,11,9,11,498.0,28.2,207095.0,16.3,-8.6,-31.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1392,2024-07-31 21:00:00,2024-08-01 02:00:00,6,1,4,474.0,23.0,57499.0,12.9,-6.3,-25.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1394,2024-08-02 01:00:00,2024-08-02 06:00:00,6,5,1,426.0,22.3,88424.0,7.2,-1.5,-2.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1395,2024-08-04 07:00:00,2024-08-04 17:00:00,11,7,7,398.0,36.2,75361.0,17.6,-12.5,-100.0,True,Intense Storm (-200 to -100 nT),Stream Interaction Region (SIR / CIR)
+1396,2024-08-04 22:00:00,2024-08-05 08:00:00,11,11,8,501.0,22.9,338677.0,20.7,-4.8,-55.0,True,Moderate Storm (-100 to -50 nT),Interplanetary Shock
+1398,2024-08-11 02:00:00,2024-08-13 11:00:00,58,57,42,523.0,39.7,172924.0,22.9,-21.0,-188.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1400,2024-08-17 14:00:00,2024-08-18 10:00:00,21,18,20,470.0,74.1,224471.0,18.0,-8.0,-20.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1401,2024-08-22 18:00:00,2024-08-22 22:00:00,5,3,0,351.0,19.8,202563.0,11.0,-4.0,-3.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1402,2024-08-27 08:00:00,2024-08-29 01:00:00,42,41,10,337.0,44.6,50671.0,18.0,-14.9,-76.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1403,2024-08-29 08:00:00,2024-08-29 14:00:00,7,6,3,307.0,16.3,68219.0,17.1,9.6,-36.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1404,2024-08-30 01:00:00,2024-08-30 09:00:00,9,9,8,363.0,18.1,183767.0,20.2,-7.9,-73.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1406,2024-08-31 13:00:00,2024-08-31 17:00:00,5,3,5,405.0,32.3,51802.0,11.5,-6.4,-51.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1408,2024-09-04 07:00:00,2024-09-04 20:00:00,14,12,11,435.0,24.0,184754.0,24.4,2.0,10.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1409,2024-09-09 16:00:00,2024-09-09 23:00:00,8,8,0,436.0,4.9,299406.0,10.2,-2.3,0.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1411,2024-09-12 04:00:00,2024-09-12 22:00:00,19,19,18,574.0,30.0,574620.0,28.4,-22.2,-121.0,True,Intense Storm (-200 to -100 nT),Interplanetary Shock
+1412,2024-09-16 23:00:00,2024-09-17 10:00:00,12,11,12,557.0,12.6,410688.0,18.2,-12.6,-121.0,True,Intense Storm (-200 to -100 nT),Unclassified Solar Wind Transient
+1414,2024-09-23 13:00:00,2024-09-23 14:00:00,2,2,1,405.0,16.0,164744.0,9.4,-5.8,-38.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1415,2024-09-24 00:00:00,2024-09-24 05:00:00,6,4,4,479.0,25.7,103550.0,10.4,1.9,-53.0,True,Moderate Storm (-100 to -50 nT),Stream Interaction Region (SIR / CIR)
+1416,2024-09-25 05:00:00,2024-09-25 08:00:00,4,4,0,513.0,5.9,272311.0,11.2,-5.6,-53.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1417,2024-09-29 09:00:00,2024-09-30 00:00:00,16,15,4,484.0,25.8,357529.0,13.3,-7.5,-25.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1418,2024-10-06 08:00:00,2024-10-06 15:00:00,8,8,6,508.0,10.2,381671.0,15.2,4.2,-47.0,False,Weak Storm (-50 to -30 nT),ICME (Catalog Confirmed)
+1419,2024-10-07 02:00:00,2024-10-07 07:00:00,6,6,5,482.0,33.2,46161.0,11.4,-3.3,-148.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1421,2024-10-07 16:00:00,2024-10-08 08:00:00,17,11,6,438.0,29.4,154003.0,16.4,-15.7,-148.0,True,Intense Storm (-200 to -100 nT),ICME (Catalog Confirmed)
+1422,2024-10-10 15:00:00,2024-10-12 07:00:00,41,38,26,753.0,31.6,1232828.0,43.7,-42.2,-333.0,True,Severe Storm (<= -200 nT),ICME (Catalog Confirmed)
+1423,2024-10-12 12:00:00,2024-10-12 13:00:00,2,1,1,629.0,5.1,96342.0,4.4,-0.9,-64.0,True,Moderate Storm (-100 to -50 nT),ICME (Catalog Confirmed)
+1425,2024-10-22 21:00:00,2024-10-23 10:00:00,14,11,4,340.0,35.3,41981.0,11.5,-4.9,-24.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1426,2024-10-26 12:00:00,2024-10-27 06:00:00,19,16,15,477.0,24.1,459822.0,24.3,-6.4,-20.0,False,Non-Geoeffective (> -30 nT),Stream Interaction Region (SIR / CIR)
+1427,2024-10-28 05:00:00,2024-10-28 16:00:00,12,10,7,572.0,17.5,472039.0,15.4,-2.1,-4.0,False,Non-Geoeffective (> -30 nT),Interplanetary Shock
+1429,2024-10-30 19:00:00,2024-10-31 15:00:00,21,17,0,564.0,2.0,351436.0,7.8,0.3,-30.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1431,2024-11-03 18:00:00,2024-11-03 19:00:00,2,0,2,454.0,15.5,96661.0,7.6,-6.5,-35.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1433,2024-11-08 05:00:00,2024-11-09 14:00:00,34,26,15,409.0,34.0,111090.0,16.7,-11.6,-101.0,True,Intense Storm (-200 to -100 nT),Unclassified Solar Wind Transient
+1437,2024-11-14 10:00:00,2024-11-14 13:00:00,4,1,1,398.0,3.1,201292.0,12.8,-8.7,-47.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1441,2024-11-20 11:00:00,2024-11-20 12:00:00,2,2,1,358.0,20.3,63513.0,6.5,3.4,-5.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1443,2024-11-29 04:00:00,2024-11-29 08:00:00,5,4,4,428.0,17.9,194865.0,15.5,4.0,-9.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1444,2024-11-29 18:00:00,2024-11-30 00:00:00,7,5,0,398.0,20.8,80466.0,11.2,-7.7,-9.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1445,2024-12-02 22:00:00,2024-12-03 03:00:00,6,5,1,435.0,14.2,138195.0,13.6,-7.7,-30.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1449,2024-12-04 03:00:00,2024-12-04 11:00:00,9,9,0,478.0,3.9,256151.0,10.2,-1.5,-21.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1450,2024-12-07 08:00:00,2024-12-07 10:00:00,3,3,0,373.0,23.6,52235.0,5.4,-0.2,-10.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1451,2024-12-07 20:00:00,2024-12-07 22:00:00,3,3,0,355.0,20.5,49841.0,4.0,-0.2,-22.0,False,Non-Geoeffective (> -30 nT),Unclassified Solar Wind Transient
+1453,2024-12-09 03:00:00,2024-12-09 12:00:00,10,10,0,498.0,2.2,530513.0,10.0,-4.6,-43.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1454,2024-12-09 18:00:00,2024-12-09 23:00:00,6,5,0,488.0,3.4,290761.0,6.7,-5.0,-36.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1455,2024-12-14 19:00:00,2024-12-14 23:00:00,5,5,0,326.0,26.7,39103.0,11.3,-4.6,-33.0,False,Weak Storm (-50 to -30 nT),Unclassified Solar Wind Transient
+1457,2024-12-17 05:00:00,2024-12-17 17:00:00,13,11,13,667.0,37.4,623803.0,29.1,-4.2,-25.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1458,2024-12-17 21:00:00,2024-12-18 14:00:00,18,13,1,692.0,2.1,544393.0,12.5,-2.6,-29.0,False,Non-Geoeffective (> -30 nT),ICME (Catalog Confirmed)
+1460,2024-12-22 01:00:00,2024-12-22 05:00:00,5,5,2,629.0,1.8,464453.0,9.2,-0.3,-42.0,False,Weak Storm (-50 to -30 nT),High-Speed Stream (HSS)
+1461,2024-12-31 17:00:00,2025-01-01 21:00:00,29,27,29,539.0,34.3,289847.0,24.7,-21.5,-212.0,True,Severe Storm (<= -200 nT),Interplanetary Shock
+1462,2025-01-02 08:00:00,2025-01-02 11:00:00,4,0,2,546.0,14.6,140495.0,11.5,-6.7,-98.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
+1463,2025-01-03 00:00:00,2025-01-03 09:00:00,10,4,8,471.0,30.9,56981.0,14.7,1.8,-84.0,True,Moderate Storm (-100 to -50 nT),ICME / Magnetic Cloud (Unlisted)
+1464,2025-01-04 01:00:00,2025-01-05 01:00:00,25,17,14,686.0,13.5,1053100.0,17.4,-13.5,-92.0,True,Moderate Storm (-100 to -50 nT),Unclassified Solar Wind Transient
